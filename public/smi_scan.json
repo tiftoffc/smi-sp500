@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-03 21:43 UTC",
+  "updated": "2026-12-04 11:11 UTC",
   "stocks": [
     {
       "ticker": "WSM",
       "name": "Williams-Sonoma, Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Specialty Retail",
-      "smi": -93.19,
-      "signal": -91.27,
-      "diff": -1.93,
+      "smi": -93.11,
+      "signal": -91.22,
+      "diff": -1.88,
       "market_cap": 22588116992,
       "revenue": 8113517056,
       "net_income": 1220637056,
@@ -16,8 +16,8 @@
       "pct_1w": -9.15,
       "rsl_26d": -22.96,
       "rsl_26w": -4.61,
-      "rsl_vs_sector_26d": -27.33,
-      "rsl_vs_sector_26w": -7.48
+      "rsl_vs_sector_26d": -27.34,
+      "rsl_vs_sector_26w": -7.5
     },
     {
       "ticker": "SNDK",
@@ -31,20 +31,20 @@
       "revenue": 28970999808,
       "net_income": 19421999104,
       "pct_1d": NaN,
-      "pct_1w": -0.02,
-      "rsl_26d": -37.74,
-      "rsl_26w": -41.52,
-      "rsl_vs_sector_26d": -30.95,
-      "rsl_vs_sector_26w": -39.38
+      "pct_1w": NaN,
+      "rsl_26d": NaN,
+      "rsl_26w": NaN,
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "WST",
       "name": "West Pharmaceutical Services, I",
       "sector": "Healthcare",
       "industry": "Medical Instruments & Supplies",
-      "smi": -79.82,
-      "signal": -78.56,
-      "diff": -1.26,
+      "smi": -79.38,
+      "signal": -78.34,
+      "diff": -1.04,
       "market_cap": 25479917568,
       "revenue": 3396699904,
       "net_income": 638899968,
@@ -52,8 +52,8 @@
       "pct_1w": -1.92,
       "rsl_26d": -8.11,
       "rsl_26w": 13.45,
-      "rsl_vs_sector_26d": -10.07,
-      "rsl_vs_sector_26w": -17.41
+      "rsl_vs_sector_26d": -10.1,
+      "rsl_vs_sector_26w": -17.2
     },
     {
       "ticker": "MDT",
@@ -70,26 +70,8 @@
       "pct_1w": -3.22,
       "rsl_26d": -1.04,
       "rsl_26w": 28.14,
-      "rsl_vs_sector_26d": -3.0,
-      "rsl_vs_sector_26w": -2.72
-    },
-    {
-      "ticker": "CI",
-      "name": "The Cigna Group",
-      "sector": "Healthcare",
-      "industry": "Healthcare Plans",
-      "smi": -76.75,
-      "signal": -77.24,
-      "diff": 0.49,
-      "market_cap": 70940155904,
-      "revenue": 286316986368,
-      "net_income": 5990000128,
-      "pct_1d": -0.14,
-      "pct_1w": -0.81,
-      "rsl_26d": -9.74,
-      "rsl_26w": -1.84,
-      "rsl_vs_sector_26d": -11.7,
-      "rsl_vs_sector_26w": -32.7
+      "rsl_vs_sector_26d": -3.03,
+      "rsl_vs_sector_26w": -2.51
     },
     {
       "ticker": "MSFT",
@@ -106,8 +88,26 @@
       "pct_1w": -4.66,
       "rsl_26d": -11.92,
       "rsl_26w": 4.14,
-      "rsl_vs_sector_26d": -5.13,
-      "rsl_vs_sector_26w": 6.28
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
+    },
+    {
+      "ticker": "CI",
+      "name": "The Cigna Group",
+      "sector": "Healthcare",
+      "industry": "Healthcare Plans",
+      "smi": -75.35,
+      "signal": -76.54,
+      "diff": 1.19,
+      "market_cap": 70940155904,
+      "revenue": 286316986368,
+      "net_income": 5990000128,
+      "pct_1d": 0.44,
+      "pct_1w": -0.23,
+      "rsl_26d": -9.22,
+      "rsl_26w": -1.27,
+      "rsl_vs_sector_26d": -11.21,
+      "rsl_vs_sector_26w": -31.92
     },
     {
       "ticker": "INTU",
@@ -124,8 +124,8 @@
       "pct_1w": 0.29,
       "rsl_26d": -17.03,
       "rsl_26w": -17.05,
-      "rsl_vs_sector_26d": -10.24,
-      "rsl_vs_sector_26w": -14.91
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "LVS",
@@ -142,17 +142,17 @@
       "pct_1w": -10.49,
       "rsl_26d": -0.66,
       "rsl_26w": -28.59,
-      "rsl_vs_sector_26d": -5.03,
-      "rsl_vs_sector_26w": -31.46
+      "rsl_vs_sector_26d": -5.04,
+      "rsl_vs_sector_26w": -31.48
     },
     {
       "ticker": "CPRT",
       "name": "Copart, Inc.",
       "sector": "Industrials",
       "industry": "Specialty Business Services",
-      "smi": -68.14,
-      "signal": -41.03,
-      "diff": -27.11,
+      "smi": -68.19,
+      "signal": -41.06,
+      "diff": -27.13,
       "market_cap": 25725517824,
       "revenue": 4722122752,
       "net_income": 1407548032,
@@ -160,8 +160,8 @@
       "pct_1w": -16.28,
       "rsl_26d": -3.98,
       "rsl_26w": -15.26,
-      "rsl_vs_sector_26d": -8.61,
-      "rsl_vs_sector_26w": -19.58
+      "rsl_vs_sector_26d": -8.62,
+      "rsl_vs_sector_26w": -19.59
     },
     {
       "ticker": "EBAY",
@@ -178,8 +178,8 @@
       "pct_1w": -7.05,
       "rsl_26d": -8.86,
       "rsl_26w": -1.42,
-      "rsl_vs_sector_26d": -13.23,
-      "rsl_vs_sector_26w": -4.29
+      "rsl_vs_sector_26d": -13.24,
+      "rsl_vs_sector_26w": -4.31
     },
     {
       "ticker": "ELV",
@@ -196,8 +196,8 @@
       "pct_1w": -0.57,
       "rsl_26d": -8.07,
       "rsl_26w": -0.62,
-      "rsl_vs_sector_26d": -10.03,
-      "rsl_vs_sector_26w": -31.48
+      "rsl_vs_sector_26d": -10.06,
+      "rsl_vs_sector_26w": -31.27
     },
     {
       "ticker": "AZO",
@@ -214,8 +214,8 @@
       "pct_1w": -7.28,
       "rsl_26d": 0.43,
       "rsl_26w": 7.54,
-      "rsl_vs_sector_26d": -3.94,
-      "rsl_vs_sector_26w": 4.67
+      "rsl_vs_sector_26d": -3.95,
+      "rsl_vs_sector_26w": 4.65
     },
     {
       "ticker": "ZTS",
@@ -232,20 +232,20 @@
       "pct_1w": -4.85,
       "rsl_26d": 1.14,
       "rsl_26w": 2.55,
-      "rsl_vs_sector_26d": -0.82,
-      "rsl_vs_sector_26w": -28.31
+      "rsl_vs_sector_26d": -0.85,
+      "rsl_vs_sector_26w": -28.1
     },
     {
       "ticker": "HRL",
       "name": "Hormel Foods Corporation",
       "sector": "Consumer Defensive",
       "industry": "Packaged Foods",
-      "smi": -58.7,
-      "signal": -42.37,
-      "diff": -16.33,
+      "smi": -58.77,
+      "signal": -42.4,
+      "diff": -16.37,
       "market_cap": 10737343488,
-      "revenue": 12146911232,
-      "net_income": 342711008,
+      "revenue": 12063194112,
+      "net_income": 505699008,
       "pct_1d": -11.6,
       "pct_1w": -15.5,
       "rsl_26d": -6.52,
@@ -258,7 +258,7 @@
       "name": "Lennar Corporation",
       "sector": "Consumer Cyclical",
       "industry": "Residential Construction",
-      "smi": -58.42,
+      "smi": -58.43,
       "signal": -45.37,
       "diff": -13.05,
       "market_cap": 18775087104,
@@ -268,8 +268,8 @@
       "pct_1w": -9.07,
       "rsl_26d": -6.69,
       "rsl_26w": -11.0,
-      "rsl_vs_sector_26d": -11.06,
-      "rsl_vs_sector_26w": -13.87
+      "rsl_vs_sector_26d": -11.07,
+      "rsl_vs_sector_26w": -13.89
     },
     {
       "ticker": "ROST",
@@ -286,8 +286,8 @@
       "pct_1w": -7.37,
       "rsl_26d": -10.12,
       "rsl_26w": -10.41,
-      "rsl_vs_sector_26d": -14.49,
-      "rsl_vs_sector_26w": -13.28
+      "rsl_vs_sector_26d": -14.5,
+      "rsl_vs_sector_26w": -13.3
     },
     {
       "ticker": "KO",
@@ -322,8 +322,8 @@
       "pct_1w": -3.49,
       "rsl_26d": -1.13,
       "rsl_26w": 18.5,
-      "rsl_vs_sector_26d": -3.09,
-      "rsl_vs_sector_26w": -12.36
+      "rsl_vs_sector_26d": -3.12,
+      "rsl_vs_sector_26w": -12.15
     },
     {
       "ticker": "WDAY",
@@ -340,16 +340,16 @@
       "pct_1w": -5.48,
       "rsl_26d": -16.99,
       "rsl_26w": 16.66,
-      "rsl_vs_sector_26d": -10.2,
-      "rsl_vs_sector_26w": 18.8
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "BR",
       "name": "Broadridge Financial Solutions,",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "smi": -47.22,
-      "signal": -46.64,
+      "smi": -47.21,
+      "signal": -46.63,
       "diff": -0.58,
       "market_cap": 20238098432,
       "revenue": 7556100096,
@@ -358,8 +358,8 @@
       "pct_1w": -4.39,
       "rsl_26d": 1.04,
       "rsl_26w": 17.91,
-      "rsl_vs_sector_26d": 7.83,
-      "rsl_vs_sector_26w": 20.05
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "VEEV",
@@ -370,14 +370,14 @@
       "signal": -52.07,
       "diff": 4.94,
       "market_cap": 43307380736,
-      "revenue": 3458097920,
-      "net_income": 1014771968,
+      "revenue": 3600297984,
+      "net_income": 1083078016,
       "pct_1d": -1.73,
       "pct_1w": -1.63,
       "rsl_26d": -14.67,
       "rsl_26w": 53.42,
-      "rsl_vs_sector_26d": -16.63,
-      "rsl_vs_sector_26w": 22.56
+      "rsl_vs_sector_26d": -16.66,
+      "rsl_vs_sector_26w": 22.77
     },
     {
       "ticker": "GIS",
@@ -430,8 +430,8 @@
       "pct_1w": -7.7,
       "rsl_26d": -0.81,
       "rsl_26w": 20.69,
-      "rsl_vs_sector_26d": -2.77,
-      "rsl_vs_sector_26w": -10.17
+      "rsl_vs_sector_26d": -2.8,
+      "rsl_vs_sector_26w": -9.96
     },
     {
       "ticker": "HCA",
@@ -448,17 +448,17 @@
       "pct_1w": -5.92,
       "rsl_26d": 2.66,
       "rsl_26w": 22.5,
-      "rsl_vs_sector_26d": 0.7,
-      "rsl_vs_sector_26w": -8.36
+      "rsl_vs_sector_26d": 0.67,
+      "rsl_vs_sector_26w": -8.15
     },
     {
       "ticker": "L",
       "name": "Loews Corporation",
       "sector": "Financial Services",
       "industry": "Insurance - Property & Casualty",
-      "smi": -45.3,
-      "signal": -37.06,
-      "diff": -8.24,
+      "smi": -45.21,
+      "signal": -37.02,
+      "diff": -8.19,
       "market_cap": 21866614784,
       "revenue": 18781999104,
       "net_income": 1488999936,
@@ -484,8 +484,8 @@
       "pct_1w": -6.65,
       "rsl_26d": -7.59,
       "rsl_26w": 14.35,
-      "rsl_vs_sector_26d": -0.8,
-      "rsl_vs_sector_26w": 16.49
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "FISV",
@@ -538,17 +538,17 @@
       "pct_1w": 0.26,
       "rsl_26d": -5.53,
       "rsl_26w": 8.91,
-      "rsl_vs_sector_26d": -7.49,
-      "rsl_vs_sector_26w": -21.95
+      "rsl_vs_sector_26d": -7.52,
+      "rsl_vs_sector_26w": -21.74
     },
     {
       "ticker": "ADBE",
       "name": "Adobe Inc.",
       "sector": "Technology",
       "industry": "Software - Application",
-      "smi": -42.68,
-      "signal": -38.41,
-      "diff": -4.27,
+      "smi": -42.69,
+      "signal": -38.42,
+      "diff": -4.28,
       "market_cap": 84771651584,
       "revenue": 25969999872,
       "net_income": 7283999744,
@@ -556,8 +556,8 @@
       "pct_1w": -6.45,
       "rsl_26d": -12.3,
       "rsl_26w": -15.97,
-      "rsl_vs_sector_26d": -5.51,
-      "rsl_vs_sector_26w": -13.83
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "PM",
@@ -592,8 +592,8 @@
       "pct_1w": -4.0,
       "rsl_26d": -1.39,
       "rsl_26w": -21.38,
-      "rsl_vs_sector_26d": -5.76,
-      "rsl_vs_sector_26w": -24.25
+      "rsl_vs_sector_26d": -5.77,
+      "rsl_vs_sector_26w": -24.27
     },
     {
       "ticker": "COO",
@@ -604,14 +604,14 @@
       "signal": -27.94,
       "diff": -12.65,
       "market_cap": 10987172864,
-      "revenue": 4236900096,
-      "net_income": 570300032,
+      "revenue": 4246299904,
+      "net_income": 596600000,
       "pct_1d": -2.96,
       "pct_1w": -7.24,
       "rsl_26d": -3.51,
       "rsl_26w": -5.6,
-      "rsl_vs_sector_26d": -5.47,
-      "rsl_vs_sector_26w": -36.46
+      "rsl_vs_sector_26d": -5.5,
+      "rsl_vs_sector_26w": -36.25
     },
     {
       "ticker": "SKYD",
@@ -646,17 +646,17 @@
       "pct_1w": -2.0,
       "rsl_26d": 9.18,
       "rsl_26w": 42.51,
-      "rsl_vs_sector_26d": 7.22,
-      "rsl_vs_sector_26w": 11.65
+      "rsl_vs_sector_26d": 7.19,
+      "rsl_vs_sector_26w": 11.86
     },
     {
       "ticker": "GL",
       "name": "Globe Life Inc.",
       "sector": "Financial Services",
       "industry": "Insurance - Life",
-      "smi": -39.75,
-      "signal": -44.0,
-      "diff": 4.25,
+      "smi": -39.77,
+      "signal": -44.01,
+      "diff": 4.24,
       "market_cap": 11621491712,
       "revenue": 6274907136,
       "net_income": 1185463040,
@@ -682,8 +682,8 @@
       "pct_1w": -4.64,
       "rsl_26d": 1.08,
       "rsl_26w": 7.44,
-      "rsl_vs_sector_26d": -3.55,
-      "rsl_vs_sector_26w": 3.12
+      "rsl_vs_sector_26d": -3.56,
+      "rsl_vs_sector_26w": 3.11
     },
     {
       "ticker": "HAS",
@@ -700,8 +700,8 @@
       "pct_1w": 1.16,
       "rsl_26d": -4.91,
       "rsl_26w": 32.64,
-      "rsl_vs_sector_26d": -9.28,
-      "rsl_vs_sector_26w": 29.77
+      "rsl_vs_sector_26d": -9.29,
+      "rsl_vs_sector_26w": 29.75
     },
     {
       "ticker": "PODD",
@@ -718,8 +718,8 @@
       "pct_1w": -7.39,
       "rsl_26d": -11.81,
       "rsl_26w": -8.84,
-      "rsl_vs_sector_26d": -13.77,
-      "rsl_vs_sector_26w": -39.7
+      "rsl_vs_sector_26d": -13.8,
+      "rsl_vs_sector_26w": -39.49
     },
     {
       "ticker": "MNST",
@@ -744,9 +744,9 @@
       "name": "O'Reilly Automotive, Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Auto Parts",
-      "smi": -37.19,
-      "signal": -10.22,
-      "diff": -26.98,
+      "smi": -37.17,
+      "signal": -10.2,
+      "diff": -26.96,
       "market_cap": 72866119680,
       "revenue": 18988156928,
       "net_income": 2710098944,
@@ -754,8 +754,8 @@
       "pct_1w": -6.04,
       "rsl_26d": 1.15,
       "rsl_26w": 4.57,
-      "rsl_vs_sector_26d": -3.22,
-      "rsl_vs_sector_26w": 1.7
+      "rsl_vs_sector_26d": -3.23,
+      "rsl_vs_sector_26w": 1.68
     },
     {
       "ticker": "KR",
@@ -780,9 +780,9 @@
       "name": "ServiceNow, Inc.",
       "sector": "Technology",
       "industry": "Software - Application",
-      "smi": -34.92,
-      "signal": -38.75,
-      "diff": 3.84,
+      "smi": -34.82,
+      "signal": -38.7,
+      "diff": 3.89,
       "market_cap": 91077214208,
       "revenue": 15431000064,
       "net_income": 1444999936,
@@ -790,8 +790,8 @@
       "pct_1w": -4.79,
       "rsl_26d": -43.31,
       "rsl_26w": -29.44,
-      "rsl_vs_sector_26d": -36.52,
-      "rsl_vs_sector_26w": -27.3
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "RMD",
@@ -808,8 +808,8 @@
       "pct_1w": -4.35,
       "rsl_26d": -6.04,
       "rsl_26w": 24.01,
-      "rsl_vs_sector_26d": -8.0,
-      "rsl_vs_sector_26w": -6.85
+      "rsl_vs_sector_26d": -8.03,
+      "rsl_vs_sector_26w": -6.64
     },
     {
       "ticker": "ABBV",
@@ -826,8 +826,8 @@
       "pct_1w": -3.02,
       "rsl_26d": -0.28,
       "rsl_26w": 32.92,
-      "rsl_vs_sector_26d": -2.24,
-      "rsl_vs_sector_26w": 2.06
+      "rsl_vs_sector_26d": -2.27,
+      "rsl_vs_sector_26w": 2.27
     },
     {
       "ticker": "CAH",
@@ -844,17 +844,17 @@
       "pct_1w": -5.19,
       "rsl_26d": 8.84,
       "rsl_26w": 36.91,
-      "rsl_vs_sector_26d": 6.88,
-      "rsl_vs_sector_26w": 6.05
+      "rsl_vs_sector_26d": 6.85,
+      "rsl_vs_sector_26w": 6.26
     },
     {
       "ticker": "FICO",
       "name": "Fair Isaac Corporation",
       "sector": "Technology",
       "industry": "Software - Application",
-      "smi": -32.16,
-      "signal": -19.14,
-      "diff": -13.03,
+      "smi": -32.09,
+      "signal": -19.1,
+      "diff": -12.99,
       "market_cap": 14179831808,
       "revenue": 2534873088,
       "net_income": 834966976,
@@ -862,17 +862,17 @@
       "pct_1w": -5.23,
       "rsl_26d": -4.13,
       "rsl_26w": -46.97,
-      "rsl_vs_sector_26d": 2.66,
-      "rsl_vs_sector_26w": -44.83
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "HBAN",
       "name": "Huntington Bancshares Incorpora",
       "sector": "Financial Services",
       "industry": "Banks - Regional",
-      "smi": -31.95,
-      "signal": -30.01,
-      "diff": -1.95,
+      "smi": -32.08,
+      "signal": -30.07,
+      "diff": -2.01,
       "market_cap": 28900653056,
       "revenue": 9815000064,
       "net_income": 2324000000,
@@ -882,6 +882,24 @@
       "rsl_26w": -10.68,
       "rsl_vs_sector_26d": -9.86,
       "rsl_vs_sector_26w": -20.8
+    },
+    {
+      "ticker": "ALL",
+      "name": "Allstate Corporation (The)",
+      "sector": "Financial Services",
+      "industry": "Insurance - Property & Casualty",
+      "smi": -31.0,
+      "signal": -18.13,
+      "diff": -12.87,
+      "market_cap": 65044574208,
+      "revenue": 70229999616,
+      "net_income": 11521999872,
+      "pct_1d": -1.15,
+      "pct_1w": -2.76,
+      "rsl_26d": 4.85,
+      "rsl_26w": 29.26,
+      "rsl_vs_sector_26d": 3.71,
+      "rsl_vs_sector_26w": 19.14
     },
     {
       "ticker": "ADSK",
@@ -898,35 +916,17 @@
       "pct_1w": -3.93,
       "rsl_26d": -2.07,
       "rsl_26w": 2.5,
-      "rsl_vs_sector_26d": 4.72,
-      "rsl_vs_sector_26w": 4.64
-    },
-    {
-      "ticker": "ALL",
-      "name": "Allstate Corporation (The)",
-      "sector": "Financial Services",
-      "industry": "Insurance - Property & Casualty",
-      "smi": -30.98,
-      "signal": -18.13,
-      "diff": -12.86,
-      "market_cap": 65044574208,
-      "revenue": 70229999616,
-      "net_income": 11521999872,
-      "pct_1d": -1.15,
-      "pct_1w": -2.76,
-      "rsl_26d": 4.85,
-      "rsl_26w": 29.26,
-      "rsl_vs_sector_26d": 3.71,
-      "rsl_vs_sector_26w": 19.14
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "AIZ",
       "name": "Assurant, Inc.",
       "sector": "Financial Services",
       "industry": "Insurance - Property & Casualty",
-      "smi": -30.3,
-      "signal": -7.48,
-      "diff": -22.82,
+      "smi": -30.11,
+      "signal": -7.39,
+      "diff": -22.72,
       "market_cap": 15317689344,
       "revenue": 13754200064,
       "net_income": 1064400000,
@@ -952,8 +952,8 @@
       "pct_1w": -1.9,
       "rsl_26d": 3.04,
       "rsl_26w": 14.08,
-      "rsl_vs_sector_26d": 1.08,
-      "rsl_vs_sector_26w": -16.78
+      "rsl_vs_sector_26d": 1.05,
+      "rsl_vs_sector_26w": -16.57
     },
     {
       "ticker": "HSIC",
@@ -970,8 +970,8 @@
       "pct_1w": -5.39,
       "rsl_26d": -0.36,
       "rsl_26w": 9.62,
-      "rsl_vs_sector_26d": -2.32,
-      "rsl_vs_sector_26w": -21.24
+      "rsl_vs_sector_26d": -2.35,
+      "rsl_vs_sector_26w": -21.03
     },
     {
       "ticker": "LYB",
@@ -988,26 +988,8 @@
       "pct_1w": -2.08,
       "rsl_26d": -17.28,
       "rsl_26w": -14.57,
-      "rsl_vs_sector_26d": -18.5,
-      "rsl_vs_sector_26w": -14.09
-    },
-    {
-      "ticker": "AFL",
-      "name": "AFLAC Incorporated",
-      "sector": "Financial Services",
-      "industry": "Insurance - Life",
-      "smi": -27.97,
-      "signal": -20.11,
-      "diff": -7.87,
-      "market_cap": 61088919552,
-      "revenue": 16600000512,
-      "net_income": 3526000128,
-      "pct_1d": -1.15,
-      "pct_1w": -3.14,
-      "rsl_26d": 1.73,
-      "rsl_26w": 10.95,
-      "rsl_vs_sector_26d": 0.59,
-      "rsl_vs_sector_26w": 0.83
+      "rsl_vs_sector_26d": -18.52,
+      "rsl_vs_sector_26w": -14.11
     },
     {
       "ticker": "COIN",
@@ -1082,6 +1064,24 @@
       "rsl_vs_sector_26w": 5.74
     },
     {
+      "ticker": "AFL",
+      "name": "AFLAC Incorporated",
+      "sector": "Financial Services",
+      "industry": "Insurance - Life",
+      "smi": -27.51,
+      "signal": -19.87,
+      "diff": -7.63,
+      "market_cap": 61088919552,
+      "revenue": 16600000512,
+      "net_income": 3526000128,
+      "pct_1d": -1.15,
+      "pct_1w": -3.14,
+      "rsl_26d": 1.73,
+      "rsl_26w": 10.95,
+      "rsl_vs_sector_26d": 0.59,
+      "rsl_vs_sector_26w": 0.83
+    },
+    {
       "ticker": "FITB",
       "name": "Fifth Third Bancorp",
       "sector": "Financial Services",
@@ -1114,8 +1114,8 @@
       "pct_1w": -6.35,
       "rsl_26d": 1.94,
       "rsl_26w": -11.46,
-      "rsl_vs_sector_26d": -0.02,
-      "rsl_vs_sector_26w": -42.32
+      "rsl_vs_sector_26d": -0.05,
+      "rsl_vs_sector_26w": -42.11
     },
     {
       "ticker": "UBER",
@@ -1132,8 +1132,8 @@
       "pct_1w": -1.52,
       "rsl_26d": -0.67,
       "rsl_26w": -7.19,
-      "rsl_vs_sector_26d": 6.12,
-      "rsl_vs_sector_26w": -5.05
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "KIM",
@@ -1168,8 +1168,8 @@
       "pct_1w": 0.2,
       "rsl_26d": 6.8,
       "rsl_26w": 23.88,
-      "rsl_vs_sector_26d": 4.84,
-      "rsl_vs_sector_26w": -6.98
+      "rsl_vs_sector_26d": 4.81,
+      "rsl_vs_sector_26w": -6.77
     },
     {
       "ticker": "FIS",
@@ -1186,8 +1186,8 @@
       "pct_1w": -5.46,
       "rsl_26d": -26.62,
       "rsl_26w": -37.81,
-      "rsl_vs_sector_26d": -19.83,
-      "rsl_vs_sector_26w": -35.67
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "ROL",
@@ -1204,8 +1204,8 @@
       "pct_1w": -4.14,
       "rsl_26d": 8.94,
       "rsl_26w": -21.78,
-      "rsl_vs_sector_26d": 4.57,
-      "rsl_vs_sector_26w": -24.65
+      "rsl_vs_sector_26d": 4.56,
+      "rsl_vs_sector_26w": -24.67
     },
     {
       "ticker": "PGR",
@@ -1244,24 +1244,6 @@
       "rsl_vs_sector_26w": -15.75
     },
     {
-      "ticker": "RF",
-      "name": "Regions Financial Corporation",
-      "sector": "Financial Services",
-      "industry": "Banks - Regional",
-      "smi": -22.04,
-      "signal": -17.17,
-      "diff": -4.88,
-      "market_cap": 22494455808,
-      "revenue": 7331999744,
-      "net_income": 2212999936,
-      "pct_1d": -2.18,
-      "pct_1w": -3.56,
-      "rsl_26d": -6.0,
-      "rsl_26w": -2.43,
-      "rsl_vs_sector_26d": -7.14,
-      "rsl_vs_sector_26w": -12.55
-    },
-    {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Technology",
@@ -1276,8 +1258,26 @@
       "pct_1w": 3.67,
       "rsl_26d": -17.5,
       "rsl_26w": -51.96,
-      "rsl_vs_sector_26d": -10.71,
-      "rsl_vs_sector_26w": -49.82
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
+    },
+    {
+      "ticker": "RF",
+      "name": "Regions Financial Corporation",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "smi": -21.89,
+      "signal": -17.09,
+      "diff": -4.8,
+      "market_cap": 22494455808,
+      "revenue": 7331999744,
+      "net_income": 2212999936,
+      "pct_1d": -2.18,
+      "pct_1w": -3.56,
+      "rsl_26d": -6.0,
+      "rsl_26w": -2.43,
+      "rsl_vs_sector_26d": -7.14,
+      "rsl_vs_sector_26w": -12.55
     },
     {
       "ticker": "AMT",
@@ -1302,9 +1302,9 @@
       "name": "The Hartford Insurance Group, I",
       "sector": "Financial Services",
       "industry": "Insurance - Diversified",
-      "smi": -21.03,
-      "signal": -6.82,
-      "diff": -14.21,
+      "smi": -20.89,
+      "signal": -6.75,
+      "diff": -14.14,
       "market_cap": 35873505280,
       "revenue": 29585999872,
       "net_income": 4318000128,
@@ -1356,9 +1356,9 @@
       "name": "STERIS plc (Ireland)",
       "sector": "Healthcare",
       "industry": "Medical Devices",
-      "smi": -20.09,
+      "smi": -20.1,
       "signal": -14.48,
-      "diff": -5.61,
+      "diff": -5.62,
       "market_cap": 24858427392,
       "revenue": 6165799936,
       "net_income": 826899968,
@@ -1366,8 +1366,8 @@
       "pct_1w": -1.98,
       "rsl_26d": 12.33,
       "rsl_26w": 21.38,
-      "rsl_vs_sector_26d": 10.37,
-      "rsl_vs_sector_26w": -9.48
+      "rsl_vs_sector_26d": 10.34,
+      "rsl_vs_sector_26w": -9.27
     },
     {
       "ticker": "DLR",
@@ -1410,9 +1410,9 @@
       "name": "Abbott Laboratories",
       "sector": "Healthcare",
       "industry": "Medical Devices",
-      "smi": -16.99,
-      "signal": -11.42,
-      "diff": -5.57,
+      "smi": -16.95,
+      "signal": -11.4,
+      "diff": -5.55,
       "market_cap": 176848568320,
       "revenue": 48228999168,
       "net_income": 4677000192,
@@ -1420,8 +1420,8 @@
       "pct_1w": -5.45,
       "rsl_26d": -0.96,
       "rsl_26w": 20.88,
-      "rsl_vs_sector_26d": -2.92,
-      "rsl_vs_sector_26w": -9.98
+      "rsl_vs_sector_26d": -2.95,
+      "rsl_vs_sector_26w": -9.77
     },
     {
       "ticker": "BDX",
@@ -1438,8 +1438,8 @@
       "pct_1w": -2.77,
       "rsl_26d": 10.3,
       "rsl_26w": 48.12,
-      "rsl_vs_sector_26d": 8.34,
-      "rsl_vs_sector_26w": 17.26
+      "rsl_vs_sector_26d": 8.31,
+      "rsl_vs_sector_26w": 17.47
     },
     {
       "ticker": "XOM",
@@ -1492,8 +1492,8 @@
       "pct_1w": -4.08,
       "rsl_26d": 0.65,
       "rsl_26w": 21.31,
-      "rsl_vs_sector_26d": -1.31,
-      "rsl_vs_sector_26w": -9.55
+      "rsl_vs_sector_26d": -1.34,
+      "rsl_vs_sector_26w": -9.34
     },
     {
       "ticker": "TJX",
@@ -1510,8 +1510,8 @@
       "pct_1w": -5.86,
       "rsl_26d": -1.56,
       "rsl_26w": -10.53,
-      "rsl_vs_sector_26d": -5.93,
-      "rsl_vs_sector_26w": -13.4
+      "rsl_vs_sector_26d": -5.94,
+      "rsl_vs_sector_26w": -13.42
     },
     {
       "ticker": "BRK.B",
@@ -1564,8 +1564,8 @@
       "pct_1w": 0.08,
       "rsl_26d": -12.13,
       "rsl_26w": -11.03,
-      "rsl_vs_sector_26d": -13.35,
-      "rsl_vs_sector_26w": -10.55
+      "rsl_vs_sector_26d": -13.37,
+      "rsl_vs_sector_26w": -10.57
     },
     {
       "ticker": "VRTX",
@@ -1582,8 +1582,8 @@
       "pct_1w": -5.56,
       "rsl_26d": 2.25,
       "rsl_26w": 19.04,
-      "rsl_vs_sector_26d": 0.29,
-      "rsl_vs_sector_26w": -11.82
+      "rsl_vs_sector_26d": 0.26,
+      "rsl_vs_sector_26w": -11.61
     },
     {
       "ticker": "MTB",
@@ -1618,8 +1618,8 @@
       "pct_1w": -2.74,
       "rsl_26d": 4.9,
       "rsl_26w": 24.09,
-      "rsl_vs_sector_26d": 0.27,
-      "rsl_vs_sector_26w": 19.77
+      "rsl_vs_sector_26d": 0.26,
+      "rsl_vs_sector_26w": 19.76
     },
     {
       "ticker": "BKNG",
@@ -1636,8 +1636,8 @@
       "pct_1w": -1.06,
       "rsl_26d": -1.48,
       "rsl_26w": -11.22,
-      "rsl_vs_sector_26d": -5.85,
-      "rsl_vs_sector_26w": -14.09
+      "rsl_vs_sector_26d": -5.86,
+      "rsl_vs_sector_26w": -14.11
     },
     {
       "ticker": "DECK",
@@ -1654,8 +1654,8 @@
       "pct_1w": -5.35,
       "rsl_26d": 0.55,
       "rsl_26w": -28.87,
-      "rsl_vs_sector_26d": -3.82,
-      "rsl_vs_sector_26w": -31.74
+      "rsl_vs_sector_26d": -3.83,
+      "rsl_vs_sector_26w": -31.76
     },
     {
       "ticker": "ARE",
@@ -1698,9 +1698,9 @@
       "name": "Cincinnati Financial Corporatio",
       "sector": "Financial Services",
       "industry": "Insurance - Property & Casualty",
-      "smi": -13.49,
-      "signal": 0.99,
-      "diff": -14.48,
+      "smi": -13.51,
+      "signal": 0.98,
+      "diff": -14.49,
       "market_cap": 28640421888,
       "revenue": 13274999808,
       "net_income": 2664000000,
@@ -1744,8 +1744,8 @@
       "pct_1w": -6.49,
       "rsl_26d": 17.83,
       "rsl_26w": 21.31,
-      "rsl_vs_sector_26d": 13.46,
-      "rsl_vs_sector_26w": 18.44
+      "rsl_vs_sector_26d": 13.45,
+      "rsl_vs_sector_26w": 18.42
     },
     {
       "ticker": "SYK",
@@ -1762,8 +1762,8 @@
       "pct_1w": -5.78,
       "rsl_26d": 4.06,
       "rsl_26w": 3.41,
-      "rsl_vs_sector_26d": 2.1,
-      "rsl_vs_sector_26w": -27.45
+      "rsl_vs_sector_26d": 2.07,
+      "rsl_vs_sector_26w": -27.24
     },
     {
       "ticker": "WYNN",
@@ -1780,8 +1780,8 @@
       "pct_1w": -4.86,
       "rsl_26d": 13.42,
       "rsl_26w": -18.65,
-      "rsl_vs_sector_26d": 9.05,
-      "rsl_vs_sector_26w": -21.52
+      "rsl_vs_sector_26d": 9.04,
+      "rsl_vs_sector_26w": -21.54
     },
     {
       "ticker": "KHC",
@@ -1888,8 +1888,8 @@
       "pct_1w": -7.27,
       "rsl_26d": -24.08,
       "rsl_26w": -3.89,
-      "rsl_vs_sector_26d": -17.29,
-      "rsl_vs_sector_26w": -1.75
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "DVA",
@@ -1906,8 +1906,8 @@
       "pct_1w": 0.02,
       "rsl_26d": -10.4,
       "rsl_26w": -16.24,
-      "rsl_vs_sector_26d": -12.36,
-      "rsl_vs_sector_26w": -47.1
+      "rsl_vs_sector_26d": -12.39,
+      "rsl_vs_sector_26w": -46.89
     },
     {
       "ticker": "MTD",
@@ -1924,8 +1924,8 @@
       "pct_1w": 1.99,
       "rsl_26d": 0.73,
       "rsl_26w": 43.8,
-      "rsl_vs_sector_26d": -1.23,
-      "rsl_vs_sector_26w": 12.94
+      "rsl_vs_sector_26d": -1.26,
+      "rsl_vs_sector_26w": 13.15
     },
     {
       "ticker": "AMD",
@@ -1942,8 +1942,8 @@
       "pct_1w": 20.79,
       "rsl_26d": -12.46,
       "rsl_26w": -4.97,
-      "rsl_vs_sector_26d": -5.67,
-      "rsl_vs_sector_26w": -2.83
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "PEP",
@@ -2040,27 +2040,27 @@
       "name": "Jacobs Solutions Inc.",
       "sector": "Industrials",
       "industry": "Engineering & Construction",
-      "smi": -7.87,
-      "signal": -22.46,
-      "diff": 14.59,
+      "smi": -6.83,
+      "signal": -21.94,
+      "diff": 15.11,
       "market_cap": 17908275200,
       "revenue": 15776850944,
       "net_income": 398692000,
-      "pct_1d": 1.49,
-      "pct_1w": 5.97,
-      "rsl_26d": 3.94,
-      "rsl_26w": 28.95,
-      "rsl_vs_sector_26d": -0.69,
-      "rsl_vs_sector_26w": 24.63
+      "pct_1d": 1.74,
+      "pct_1w": 6.22,
+      "rsl_26d": 4.18,
+      "rsl_26w": 29.25,
+      "rsl_vs_sector_26d": -0.46,
+      "rsl_vs_sector_26w": 24.92
     },
     {
       "ticker": "DG",
       "name": "Dollar General Corporation",
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
-      "smi": -6.64,
-      "signal": 1.54,
-      "diff": -8.18,
+      "smi": -6.49,
+      "signal": 1.61,
+      "diff": -8.1,
       "market_cap": 29567062016,
       "revenue": 43637997568,
       "net_income": 1703399040,
@@ -2076,9 +2076,9 @@
       "name": "DexCom, Inc.",
       "sector": "Healthcare",
       "industry": "Medical Devices",
-      "smi": -3.88,
-      "signal": 22.75,
-      "diff": -26.63,
+      "smi": -3.9,
+      "signal": 22.74,
+      "diff": -26.64,
       "market_cap": 26680907776,
       "revenue": 5104399872,
       "net_income": 991000000,
@@ -2086,8 +2086,8 @@
       "pct_1w": -15.68,
       "rsl_26d": -8.94,
       "rsl_26w": -2.98,
-      "rsl_vs_sector_26d": -10.9,
-      "rsl_vs_sector_26w": -33.84
+      "rsl_vs_sector_26d": -10.93,
+      "rsl_vs_sector_26w": -33.63
     },
     {
       "ticker": "ADM",
@@ -2140,8 +2140,8 @@
       "pct_1w": -4.62,
       "rsl_26d": 4.33,
       "rsl_26w": 38.5,
-      "rsl_vs_sector_26d": 2.37,
-      "rsl_vs_sector_26w": 7.64
+      "rsl_vs_sector_26d": 2.34,
+      "rsl_vs_sector_26w": 7.85
     },
     {
       "ticker": "PHM",
@@ -2158,8 +2158,8 @@
       "pct_1w": -5.83,
       "rsl_26d": 4.4,
       "rsl_26w": 7.91,
-      "rsl_vs_sector_26d": 0.03,
-      "rsl_vs_sector_26w": 5.04
+      "rsl_vs_sector_26d": 0.02,
+      "rsl_vs_sector_26w": 5.02
     },
     {
       "ticker": "WMT",
@@ -2230,8 +2230,8 @@
       "pct_1w": -3.91,
       "rsl_26d": 4.81,
       "rsl_26w": 13.05,
-      "rsl_vs_sector_26d": 0.18,
-      "rsl_vs_sector_26w": 8.73
+      "rsl_vs_sector_26d": 0.17,
+      "rsl_vs_sector_26w": 8.72
     },
     {
       "ticker": "UNH",
@@ -2248,8 +2248,8 @@
       "pct_1w": 4.85,
       "rsl_26d": -11.55,
       "rsl_26w": -3.42,
-      "rsl_vs_sector_26d": -13.51,
-      "rsl_vs_sector_26w": -34.28
+      "rsl_vs_sector_26d": -13.54,
+      "rsl_vs_sector_26w": -34.07
     },
     {
       "ticker": "USB",
@@ -2284,8 +2284,8 @@
       "pct_1w": -6.23,
       "rsl_26d": 0.39,
       "rsl_26w": 0.65,
-      "rsl_vs_sector_26d": -3.98,
-      "rsl_vs_sector_26w": -2.22
+      "rsl_vs_sector_26d": -3.99,
+      "rsl_vs_sector_26w": -2.24
     },
     {
       "ticker": "CEG",
@@ -2428,8 +2428,8 @@
       "pct_1w": 5.23,
       "rsl_26d": -13.34,
       "rsl_26w": -51.1,
-      "rsl_vs_sector_26d": -14.56,
-      "rsl_vs_sector_26w": -50.62
+      "rsl_vs_sector_26d": -14.58,
+      "rsl_vs_sector_26w": -50.64
     },
     {
       "ticker": "TPL",
@@ -2518,8 +2518,8 @@
       "pct_1w": 3.83,
       "rsl_26d": -3.98,
       "rsl_26w": 43.09,
-      "rsl_vs_sector_26d": -5.94,
-      "rsl_vs_sector_26w": 12.23
+      "rsl_vs_sector_26d": -5.97,
+      "rsl_vs_sector_26w": 12.44
     },
     {
       "ticker": "DAL",
@@ -2536,8 +2536,8 @@
       "pct_1w": 1.27,
       "rsl_26d": 3.13,
       "rsl_26w": 2.38,
-      "rsl_vs_sector_26d": -1.5,
-      "rsl_vs_sector_26w": -1.94
+      "rsl_vs_sector_26d": -1.51,
+      "rsl_vs_sector_26w": -1.95
     },
     {
       "ticker": "GS",
@@ -2572,8 +2572,8 @@
       "pct_1w": -0.09,
       "rsl_26d": 8.64,
       "rsl_26w": 26.21,
-      "rsl_vs_sector_26d": 6.68,
-      "rsl_vs_sector_26w": -4.65
+      "rsl_vs_sector_26d": 6.65,
+      "rsl_vs_sector_26w": -4.44
     },
     {
       "ticker": "SCHW",
@@ -2608,8 +2608,8 @@
       "pct_1w": -0.48,
       "rsl_26d": -2.87,
       "rsl_26w": -19.53,
-      "rsl_vs_sector_26d": -7.24,
-      "rsl_vs_sector_26w": -22.4
+      "rsl_vs_sector_26d": -7.25,
+      "rsl_vs_sector_26w": -22.42
     },
     {
       "ticker": "SWKS",
@@ -2626,8 +2626,8 @@
       "pct_1w": -0.09,
       "rsl_26d": -4.14,
       "rsl_26w": 5.25,
-      "rsl_vs_sector_26d": 2.65,
-      "rsl_vs_sector_26w": 7.39
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "SNA",
@@ -2644,8 +2644,8 @@
       "pct_1w": -0.75,
       "rsl_26d": 0.83,
       "rsl_26w": -2.28,
-      "rsl_vs_sector_26d": -3.8,
-      "rsl_vs_sector_26w": -6.6
+      "rsl_vs_sector_26d": -3.81,
+      "rsl_vs_sector_26w": -6.61
     },
     {
       "ticker": "TMO",
@@ -2662,8 +2662,8 @@
       "pct_1w": 1.31,
       "rsl_26d": 0.21,
       "rsl_26w": 41.26,
-      "rsl_vs_sector_26d": -1.75,
-      "rsl_vs_sector_26w": 10.4
+      "rsl_vs_sector_26d": -1.78,
+      "rsl_vs_sector_26w": 10.61
     },
     {
       "ticker": "FSLR",
@@ -2680,8 +2680,8 @@
       "pct_1w": 3.61,
       "rsl_26d": -12.87,
       "rsl_26w": -50.06,
-      "rsl_vs_sector_26d": -6.08,
-      "rsl_vs_sector_26w": -47.92
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "CB",
@@ -2734,8 +2734,8 @@
       "pct_1w": -6.15,
       "rsl_26d": -2.74,
       "rsl_26w": -7.5,
-      "rsl_vs_sector_26d": -7.11,
-      "rsl_vs_sector_26w": -10.37
+      "rsl_vs_sector_26d": -7.12,
+      "rsl_vs_sector_26w": -10.39
     },
     {
       "ticker": "ISRG",
@@ -2752,8 +2752,8 @@
       "pct_1w": -1.91,
       "rsl_26d": -6.03,
       "rsl_26w": -1.33,
-      "rsl_vs_sector_26d": -7.99,
-      "rsl_vs_sector_26w": -32.19
+      "rsl_vs_sector_26d": -8.02,
+      "rsl_vs_sector_26w": -31.98
     },
     {
       "ticker": "AON",
@@ -2788,8 +2788,8 @@
       "pct_1w": -4.07,
       "rsl_26d": 1.9,
       "rsl_26w": 28.14,
-      "rsl_vs_sector_26d": -2.73,
-      "rsl_vs_sector_26w": 23.82
+      "rsl_vs_sector_26d": -2.74,
+      "rsl_vs_sector_26w": 23.81
     },
     {
       "ticker": "TXT",
@@ -2806,8 +2806,8 @@
       "pct_1w": 3.45,
       "rsl_26d": 7.02,
       "rsl_26w": -8.77,
-      "rsl_vs_sector_26d": 2.39,
-      "rsl_vs_sector_26w": -13.09
+      "rsl_vs_sector_26d": 2.38,
+      "rsl_vs_sector_26w": -13.1
     },
     {
       "ticker": "EW",
@@ -2824,8 +2824,8 @@
       "pct_1w": -1.32,
       "rsl_26d": 15.57,
       "rsl_26w": 21.38,
-      "rsl_vs_sector_26d": 13.61,
-      "rsl_vs_sector_26w": -9.48
+      "rsl_vs_sector_26d": 13.58,
+      "rsl_vs_sector_26w": -9.27
     },
     {
       "ticker": "MPC",
@@ -2860,8 +2860,8 @@
       "pct_1w": -1.4,
       "rsl_26d": 14.24,
       "rsl_26w": 16.2,
-      "rsl_vs_sector_26d": 9.87,
-      "rsl_vs_sector_26w": 13.33
+      "rsl_vs_sector_26d": 9.86,
+      "rsl_vs_sector_26w": 13.31
     },
     {
       "ticker": "MCO",
@@ -2914,8 +2914,8 @@
       "pct_1w": 6.36,
       "rsl_26d": -24.47,
       "rsl_26w": 0.86,
-      "rsl_vs_sector_26d": -17.68,
-      "rsl_vs_sector_26w": 3.0
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "AMAT",
@@ -2932,8 +2932,8 @@
       "pct_1w": 10.57,
       "rsl_26d": -12.96,
       "rsl_26w": -23.35,
-      "rsl_vs_sector_26d": -6.17,
-      "rsl_vs_sector_26w": -21.21
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "CMCSA",
@@ -3004,8 +3004,8 @@
       "pct_1w": -2.46,
       "rsl_26d": 0.0,
       "rsl_26w": 11.33,
-      "rsl_vs_sector_26d": 6.79,
-      "rsl_vs_sector_26w": 13.47
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "MGM",
@@ -3022,8 +3022,8 @@
       "pct_1w": -3.43,
       "rsl_26d": 19.54,
       "rsl_26w": -23.38,
-      "rsl_vs_sector_26d": 15.17,
-      "rsl_vs_sector_26w": -26.25
+      "rsl_vs_sector_26d": 15.16,
+      "rsl_vs_sector_26w": -26.27
     },
     {
       "ticker": "HSY",
@@ -3058,8 +3058,8 @@
       "pct_1w": 5.15,
       "rsl_26d": -10.22,
       "rsl_26w": -10.44,
-      "rsl_vs_sector_26d": -3.43,
-      "rsl_vs_sector_26w": -8.3
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "CVS",
@@ -3076,8 +3076,8 @@
       "pct_1w": 5.24,
       "rsl_26d": -6.39,
       "rsl_26w": -4.98,
-      "rsl_vs_sector_26d": -8.35,
-      "rsl_vs_sector_26w": -35.84
+      "rsl_vs_sector_26d": -8.38,
+      "rsl_vs_sector_26w": -35.63
     },
     {
       "ticker": "IBKR",
@@ -3112,8 +3112,8 @@
       "pct_1w": 0.11,
       "rsl_26d": -16.26,
       "rsl_26w": 14.06,
-      "rsl_vs_sector_26d": -9.47,
-      "rsl_vs_sector_26w": 16.2
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "BG",
@@ -3148,8 +3148,8 @@
       "pct_1w": 9.84,
       "rsl_26d": -13.98,
       "rsl_26w": -11.08,
-      "rsl_vs_sector_26d": -7.19,
-      "rsl_vs_sector_26w": -8.94
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "PAYX",
@@ -3166,8 +3166,8 @@
       "pct_1w": -2.69,
       "rsl_26d": 5.53,
       "rsl_26w": 21.35,
-      "rsl_vs_sector_26d": 12.32,
-      "rsl_vs_sector_26w": 23.49
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "AVY",
@@ -3184,8 +3184,8 @@
       "pct_1w": -2.65,
       "rsl_26d": 2.67,
       "rsl_26w": 18.71,
-      "rsl_vs_sector_26d": -1.7,
-      "rsl_vs_sector_26w": 15.84
+      "rsl_vs_sector_26d": -1.71,
+      "rsl_vs_sector_26w": 15.82
     },
     {
       "ticker": "EXC",
@@ -3238,8 +3238,8 @@
       "pct_1w": -6.98,
       "rsl_26d": -2.16,
       "rsl_26w": -33.59,
-      "rsl_vs_sector_26d": -6.53,
-      "rsl_vs_sector_26w": -36.46
+      "rsl_vs_sector_26d": -6.54,
+      "rsl_vs_sector_26w": -36.48
     },
     {
       "ticker": "LRCX",
@@ -3256,8 +3256,8 @@
       "pct_1w": 14.2,
       "rsl_26d": -12.28,
       "rsl_26w": -33.48,
-      "rsl_vs_sector_26d": -5.49,
-      "rsl_vs_sector_26w": -31.34
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "CASY",
@@ -3274,8 +3274,8 @@
       "pct_1w": 1.77,
       "rsl_26d": 1.97,
       "rsl_26w": -7.21,
-      "rsl_vs_sector_26d": -2.4,
-      "rsl_vs_sector_26w": -10.08
+      "rsl_vs_sector_26d": -2.41,
+      "rsl_vs_sector_26w": -10.1
     },
     {
       "ticker": "COR",
@@ -3292,8 +3292,8 @@
       "pct_1w": -0.52,
       "rsl_26d": 8.45,
       "rsl_26w": 31.26,
-      "rsl_vs_sector_26d": 6.49,
-      "rsl_vs_sector_26w": 0.4
+      "rsl_vs_sector_26d": 6.46,
+      "rsl_vs_sector_26w": 0.61
     },
     {
       "ticker": "ERIE",
@@ -3346,8 +3346,8 @@
       "pct_1w": -5.18,
       "rsl_26d": 9.1,
       "rsl_26w": 27.68,
-      "rsl_vs_sector_26d": 15.89,
-      "rsl_vs_sector_26w": 29.82
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "WM",
@@ -3364,8 +3364,8 @@
       "pct_1w": -2.09,
       "rsl_26d": 2.68,
       "rsl_26w": 15.5,
-      "rsl_vs_sector_26d": -1.95,
-      "rsl_vs_sector_26w": 11.18
+      "rsl_vs_sector_26d": -1.96,
+      "rsl_vs_sector_26w": 11.17
     },
     {
       "ticker": "DHR",
@@ -3382,8 +3382,8 @@
       "pct_1w": 0.45,
       "rsl_26d": -1.56,
       "rsl_26w": 25.5,
-      "rsl_vs_sector_26d": -3.52,
-      "rsl_vs_sector_26w": -5.36
+      "rsl_vs_sector_26d": -3.55,
+      "rsl_vs_sector_26w": -5.15
     },
     {
       "ticker": "GM",
@@ -3400,8 +3400,8 @@
       "pct_1w": -2.87,
       "rsl_26d": 1.29,
       "rsl_26w": -1.58,
-      "rsl_vs_sector_26d": -3.08,
-      "rsl_vs_sector_26w": -4.45
+      "rsl_vs_sector_26d": -3.09,
+      "rsl_vs_sector_26w": -4.47
     },
     {
       "ticker": "RJF",
@@ -3436,8 +3436,8 @@
       "pct_1w": 1.01,
       "rsl_26d": -30.8,
       "rsl_26w": -28.41,
-      "rsl_vs_sector_26d": -24.01,
-      "rsl_vs_sector_26w": -26.27
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "PSA",
@@ -3544,8 +3544,8 @@
       "pct_1w": 0.28,
       "rsl_26d": -2.31,
       "rsl_26w": -1.46,
-      "rsl_vs_sector_26d": -6.68,
-      "rsl_vs_sector_26w": -4.33
+      "rsl_vs_sector_26d": -6.69,
+      "rsl_vs_sector_26w": -4.35
     },
     {
       "ticker": "COP",
@@ -3580,8 +3580,8 @@
       "pct_1w": -3.61,
       "rsl_26d": 10.44,
       "rsl_26w": 29.54,
-      "rsl_vs_sector_26d": 8.48,
-      "rsl_vs_sector_26w": -1.32
+      "rsl_vs_sector_26d": 8.45,
+      "rsl_vs_sector_26w": -1.11
     },
     {
       "ticker": "APA",
@@ -3616,8 +3616,8 @@
       "pct_1w": 5.87,
       "rsl_26d": 2.24,
       "rsl_26w": -4.38,
-      "rsl_vs_sector_26d": -2.13,
-      "rsl_vs_sector_26w": -7.25
+      "rsl_vs_sector_26d": -2.14,
+      "rsl_vs_sector_26w": -7.27
     },
     {
       "ticker": "PNW",
@@ -3670,8 +3670,8 @@
       "pct_1w": 1.28,
       "rsl_26d": 4.52,
       "rsl_26w": 22.57,
-      "rsl_vs_sector_26d": -0.11,
-      "rsl_vs_sector_26w": 18.25
+      "rsl_vs_sector_26d": -0.12,
+      "rsl_vs_sector_26w": 18.24
     },
     {
       "ticker": "ECHO",
@@ -3742,8 +3742,8 @@
       "pct_1w": 14.37,
       "rsl_26d": 0.51,
       "rsl_26w": -22.72,
-      "rsl_vs_sector_26d": 7.3,
-      "rsl_vs_sector_26w": -20.58
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "FCX",
@@ -3760,8 +3760,8 @@
       "pct_1w": 10.85,
       "rsl_26d": -18.39,
       "rsl_26w": -17.72,
-      "rsl_vs_sector_26d": -19.61,
-      "rsl_vs_sector_26w": -17.24
+      "rsl_vs_sector_26d": -19.63,
+      "rsl_vs_sector_26w": -17.26
     },
     {
       "ticker": "BLK",
@@ -3796,8 +3796,8 @@
       "pct_1w": -2.87,
       "rsl_26d": 13.65,
       "rsl_26w": 0.86,
-      "rsl_vs_sector_26d": 9.02,
-      "rsl_vs_sector_26w": -3.46
+      "rsl_vs_sector_26d": 9.01,
+      "rsl_vs_sector_26w": -3.47
     },
     {
       "ticker": "APTV",
@@ -3814,8 +3814,8 @@
       "pct_1w": 1.36,
       "rsl_26d": -12.81,
       "rsl_26w": -43.98,
-      "rsl_vs_sector_26d": -17.18,
-      "rsl_vs_sector_26w": -46.85
+      "rsl_vs_sector_26d": -17.19,
+      "rsl_vs_sector_26w": -46.87
     },
     {
       "ticker": "CVX",
@@ -3850,8 +3850,8 @@
       "pct_1w": 6.21,
       "rsl_26d": 4.29,
       "rsl_26w": 42.0,
-      "rsl_vs_sector_26d": 2.33,
-      "rsl_vs_sector_26w": 11.14
+      "rsl_vs_sector_26d": 2.3,
+      "rsl_vs_sector_26w": 11.35
     },
     {
       "ticker": "STZ",
@@ -3958,8 +3958,8 @@
       "pct_1w": 1.84,
       "rsl_26d": 2.39,
       "rsl_26w": 34.55,
-      "rsl_vs_sector_26d": 0.43,
-      "rsl_vs_sector_26w": 3.69
+      "rsl_vs_sector_26d": 0.4,
+      "rsl_vs_sector_26w": 3.9
     },
     {
       "ticker": "AOS",
@@ -3976,8 +3976,8 @@
       "pct_1w": -1.35,
       "rsl_26d": 7.59,
       "rsl_26w": 18.43,
-      "rsl_vs_sector_26d": 2.96,
-      "rsl_vs_sector_26w": 14.11
+      "rsl_vs_sector_26d": 2.95,
+      "rsl_vs_sector_26w": 14.1
     },
     {
       "ticker": "WELL",
@@ -4012,26 +4012,8 @@
       "pct_1w": 17.61,
       "rsl_26d": -21.09,
       "rsl_26w": 12.16,
-      "rsl_vs_sector_26d": -14.3,
-      "rsl_vs_sector_26w": 14.3
-    },
-    {
-      "ticker": "QCOM",
-      "name": "QUALCOMM Incorporated",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "smi": 24.37,
-      "signal": 23.85,
-      "diff": 0.52,
-      "market_cap": 180862091264,
-      "revenue": 43120001024,
-      "net_income": 13628000256,
-      "pct_1d": 1.46,
-      "pct_1w": 0.22,
-      "rsl_26d": -8.22,
-      "rsl_26w": -32.05,
-      "rsl_vs_sector_26d": -1.43,
-      "rsl_vs_sector_26w": -29.91
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "PFE",
@@ -4048,8 +4030,8 @@
       "pct_1w": -0.49,
       "rsl_26d": -3.58,
       "rsl_26w": 11.67,
-      "rsl_vs_sector_26d": -5.54,
-      "rsl_vs_sector_26w": -19.19
+      "rsl_vs_sector_26d": -5.57,
+      "rsl_vs_sector_26w": -18.98
     },
     {
       "ticker": "VLO",
@@ -4084,8 +4066,26 @@
       "pct_1w": -2.8,
       "rsl_26d": 8.0,
       "rsl_26w": 29.36,
-      "rsl_vs_sector_26d": 6.04,
-      "rsl_vs_sector_26w": -1.5
+      "rsl_vs_sector_26d": 6.01,
+      "rsl_vs_sector_26w": -1.29
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Incorporated",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "smi": 25.82,
+      "signal": 24.57,
+      "diff": 1.24,
+      "market_cap": 180862091264,
+      "revenue": 43120001024,
+      "net_income": 13628000256,
+      "pct_1d": 2.02,
+      "pct_1w": 0.78,
+      "rsl_26d": -7.71,
+      "rsl_26w": -31.67,
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "BRO",
@@ -4138,8 +4138,8 @@
       "pct_1w": 2.65,
       "rsl_26d": 4.34,
       "rsl_26w": 3.17,
-      "rsl_vs_sector_26d": 11.13,
-      "rsl_vs_sector_26w": 5.31
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "ULTA",
@@ -4150,14 +4150,14 @@
       "signal": 19.61,
       "diff": 6.69,
       "market_cap": 27212994560,
-      "revenue": 12955516928,
-      "net_income": 1210027008,
+      "revenue": 13179385856,
+      "net_income": 1230829056,
       "pct_1d": -1.96,
       "pct_1w": -0.96,
       "rsl_26d": 1.53,
       "rsl_26w": 25.08,
-      "rsl_vs_sector_26d": -2.84,
-      "rsl_vs_sector_26w": 22.21
+      "rsl_vs_sector_26d": -2.85,
+      "rsl_vs_sector_26w": 22.19
     },
     {
       "ticker": "UAL",
@@ -4174,8 +4174,8 @@
       "pct_1w": 4.24,
       "rsl_26d": 4.05,
       "rsl_26w": -5.1,
-      "rsl_vs_sector_26d": -0.58,
-      "rsl_vs_sector_26w": -9.42
+      "rsl_vs_sector_26d": -0.59,
+      "rsl_vs_sector_26w": -9.43
     },
     {
       "ticker": "TYL",
@@ -4192,8 +4192,8 @@
       "pct_1w": -0.54,
       "rsl_26d": 10.4,
       "rsl_26w": 33.48,
-      "rsl_vs_sector_26d": 17.19,
-      "rsl_vs_sector_26w": 35.62
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "BXP",
@@ -4246,8 +4246,8 @@
       "pct_1w": 2.34,
       "rsl_26d": 8.1,
       "rsl_26w": 17.83,
-      "rsl_vs_sector_26d": 3.47,
-      "rsl_vs_sector_26w": 13.51
+      "rsl_vs_sector_26d": 3.46,
+      "rsl_vs_sector_26w": 13.5
     },
     {
       "ticker": "NFLX",
@@ -4300,8 +4300,8 @@
       "pct_1w": 3.84,
       "rsl_26d": -10.75,
       "rsl_26w": -18.33,
-      "rsl_vs_sector_26d": -3.96,
-      "rsl_vs_sector_26w": -16.19
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "PFG",
@@ -4354,8 +4354,8 @@
       "pct_1w": -0.41,
       "rsl_26d": -2.82,
       "rsl_26w": 13.79,
-      "rsl_vs_sector_26d": -7.19,
-      "rsl_vs_sector_26w": 10.92
+      "rsl_vs_sector_26d": -7.2,
+      "rsl_vs_sector_26w": 10.9
     },
     {
       "ticker": "DTE",
@@ -4398,9 +4398,9 @@
       "name": "Accenture plc",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "smi": 28.71,
-      "signal": 11.97,
-      "diff": 16.74,
+      "smi": 28.69,
+      "signal": 11.96,
+      "diff": 16.73,
       "market_cap": 147507150848,
       "revenue": 74183442432,
       "net_income": 8367055872,
@@ -4408,8 +4408,8 @@
       "pct_1w": 3.83,
       "rsl_26d": 6.18,
       "rsl_26w": 36.17,
-      "rsl_vs_sector_26d": 12.97,
-      "rsl_vs_sector_26w": 38.31
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "NTAP",
@@ -4426,8 +4426,8 @@
       "pct_1w": 6.18,
       "rsl_26d": -23.02,
       "rsl_26w": 1.05,
-      "rsl_vs_sector_26d": -16.23,
-      "rsl_vs_sector_26w": 3.19
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "MCD",
@@ -4444,8 +4444,8 @@
       "pct_1w": -0.19,
       "rsl_26d": 13.43,
       "rsl_26w": 2.76,
-      "rsl_vs_sector_26d": 9.06,
-      "rsl_vs_sector_26w": -0.11
+      "rsl_vs_sector_26d": 9.05,
+      "rsl_vs_sector_26w": -0.13
     },
     {
       "ticker": "PPL",
@@ -4480,8 +4480,8 @@
       "pct_1w": 2.33,
       "rsl_26d": 0.23,
       "rsl_26w": 8.09,
-      "rsl_vs_sector_26d": -0.99,
-      "rsl_vs_sector_26w": 8.57
+      "rsl_vs_sector_26d": -1.01,
+      "rsl_vs_sector_26w": 8.55
     },
     {
       "ticker": "KMB",
@@ -4534,8 +4534,8 @@
       "pct_1w": 3.79,
       "rsl_26d": -8.8,
       "rsl_26w": -13.08,
-      "rsl_vs_sector_26d": -10.02,
-      "rsl_vs_sector_26w": -12.6
+      "rsl_vs_sector_26d": -10.04,
+      "rsl_vs_sector_26w": -12.62
     },
     {
       "ticker": "GEHC",
@@ -4552,8 +4552,8 @@
       "pct_1w": -0.73,
       "rsl_26d": 16.33,
       "rsl_26w": 32.84,
-      "rsl_vs_sector_26d": 14.37,
-      "rsl_vs_sector_26w": 1.98
+      "rsl_vs_sector_26d": 14.34,
+      "rsl_vs_sector_26w": 2.19
     },
     {
       "ticker": "VLTO",
@@ -4570,8 +4570,8 @@
       "pct_1w": -0.37,
       "rsl_26d": 16.04,
       "rsl_26w": 46.03,
-      "rsl_vs_sector_26d": 11.41,
-      "rsl_vs_sector_26w": 41.71
+      "rsl_vs_sector_26d": 11.4,
+      "rsl_vs_sector_26w": 41.7
     },
     {
       "ticker": "EXR",
@@ -4606,8 +4606,8 @@
       "pct_1w": 0.9,
       "rsl_26d": 10.96,
       "rsl_26w": 41.46,
-      "rsl_vs_sector_26d": 6.33,
-      "rsl_vs_sector_26w": 37.14
+      "rsl_vs_sector_26d": 6.32,
+      "rsl_vs_sector_26w": 37.13
     },
     {
       "ticker": "BNY",
@@ -4678,8 +4678,8 @@
       "pct_1w": -2.26,
       "rsl_26d": -2.13,
       "rsl_26w": -8.71,
-      "rsl_vs_sector_26d": -4.09,
-      "rsl_vs_sector_26w": -39.57
+      "rsl_vs_sector_26d": -4.12,
+      "rsl_vs_sector_26w": -39.36
     },
     {
       "ticker": "FANG",
@@ -4714,8 +4714,8 @@
       "pct_1w": 2.07,
       "rsl_26d": 13.93,
       "rsl_26w": 45.39,
-      "rsl_vs_sector_26d": 11.97,
-      "rsl_vs_sector_26w": 14.53
+      "rsl_vs_sector_26d": 11.94,
+      "rsl_vs_sector_26w": 14.74
     },
     {
       "ticker": "SMCI",
@@ -4732,8 +4732,8 @@
       "pct_1w": 11.24,
       "rsl_26d": -26.1,
       "rsl_26w": -43.74,
-      "rsl_vs_sector_26d": -19.31,
-      "rsl_vs_sector_26w": -41.6
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "MRK",
@@ -4750,8 +4750,8 @@
       "pct_1w": 1.75,
       "rsl_26d": 0.66,
       "rsl_26w": 21.82,
-      "rsl_vs_sector_26d": -1.3,
-      "rsl_vs_sector_26w": -9.04
+      "rsl_vs_sector_26d": -1.33,
+      "rsl_vs_sector_26w": -8.83
     },
     {
       "ticker": "CMS",
@@ -4786,8 +4786,8 @@
       "pct_1w": 4.85,
       "rsl_26d": -8.85,
       "rsl_26w": 12.42,
-      "rsl_vs_sector_26d": -13.22,
-      "rsl_vs_sector_26w": 9.55
+      "rsl_vs_sector_26d": -13.23,
+      "rsl_vs_sector_26w": 9.53
     },
     {
       "ticker": "MAA",
@@ -4822,8 +4822,8 @@
       "pct_1w": 9.27,
       "rsl_26d": -1.34,
       "rsl_26w": 1.41,
-      "rsl_vs_sector_26d": -2.56,
-      "rsl_vs_sector_26w": 1.89
+      "rsl_vs_sector_26d": -2.58,
+      "rsl_vs_sector_26w": 1.87
     },
     {
       "ticker": "ETR",
@@ -4876,8 +4876,8 @@
       "pct_1w": 29.78,
       "rsl_26d": 1.34,
       "rsl_26w": 48.63,
-      "rsl_vs_sector_26d": 8.13,
-      "rsl_vs_sector_26w": 50.77
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "AXP",
@@ -4957,17 +4957,17 @@
       "sector": "Healthcare",
       "industry": "Diagnostics & Research",
       "smi": 39.08,
-      "signal": 40.8,
+      "signal": 40.81,
       "diff": -1.72,
       "market_cap": 56099364864,
       "revenue": 4662220800,
       "net_income": 1182190976,
       "pct_1d": -1.23,
-      "pct_1w": 0.36,
+      "pct_1w": 0.37,
       "rsl_26d": 26.87,
-      "rsl_26w": 26.35,
-      "rsl_vs_sector_26d": 24.91,
-      "rsl_vs_sector_26w": -4.51
+      "rsl_26w": 26.36,
+      "rsl_vs_sector_26d": 24.88,
+      "rsl_vs_sector_26w": -4.29
     },
     {
       "ticker": "IFF",
@@ -4984,8 +4984,8 @@
       "pct_1w": -1.44,
       "rsl_26d": -8.95,
       "rsl_26w": 12.72,
-      "rsl_vs_sector_26d": -10.17,
-      "rsl_vs_sector_26w": 13.2
+      "rsl_vs_sector_26d": -10.19,
+      "rsl_vs_sector_26w": 13.18
     },
     {
       "ticker": "FDS",
@@ -5020,8 +5020,8 @@
       "pct_1w": 1.2,
       "rsl_26d": 0.13,
       "rsl_26w": 4.46,
-      "rsl_vs_sector_26d": -4.24,
-      "rsl_vs_sector_26w": 1.59
+      "rsl_vs_sector_26d": -4.25,
+      "rsl_vs_sector_26w": 1.57
     },
     {
       "ticker": "BEN",
@@ -5074,8 +5074,8 @@
       "pct_1w": -0.84,
       "rsl_26d": 0.85,
       "rsl_26w": 26.79,
-      "rsl_vs_sector_26d": -3.52,
-      "rsl_vs_sector_26w": 23.92
+      "rsl_vs_sector_26d": -3.53,
+      "rsl_vs_sector_26w": 23.9
     },
     {
       "ticker": "COST",
@@ -5105,7 +5105,7 @@
       "diff": 13.3,
       "market_cap": 3537475207168,
       "revenue": 471097999360,
-      "net_income": 235693621248,
+      "net_income": 235310006272,
       "pct_1d": -0.26,
       "pct_1w": 6.18,
       "rsl_26d": -9.18,
@@ -5128,8 +5128,8 @@
       "pct_1w": 26.63,
       "rsl_26d": -25.06,
       "rsl_26w": -10.36,
-      "rsl_vs_sector_26d": -18.27,
-      "rsl_vs_sector_26w": -8.22
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "CBRE",
@@ -5182,8 +5182,8 @@
       "pct_1w": 3.34,
       "rsl_26d": -3.71,
       "rsl_26w": 49.24,
-      "rsl_vs_sector_26d": -5.67,
-      "rsl_vs_sector_26w": 18.38
+      "rsl_vs_sector_26d": -5.7,
+      "rsl_vs_sector_26w": 18.59
     },
     {
       "ticker": "GOOGL",
@@ -5195,7 +5195,7 @@
       "diff": 13.89,
       "market_cap": 3586282487808,
       "revenue": 471097999360,
-      "net_income": 235693621248,
+      "net_income": 235310006272,
       "pct_1d": 0.03,
       "pct_1w": 6.81,
       "rsl_26d": -9.01,
@@ -5208,18 +5208,18 @@
       "name": "Host Hotels & Resorts, Inc.",
       "sector": "Real Estate",
       "industry": "REIT - Hotel & Motel",
-      "smi": 43.26,
-      "signal": 26.68,
-      "diff": 16.58,
+      "smi": 43.4,
+      "signal": 26.75,
+      "diff": 16.65,
       "market_cap": 17818777600,
       "revenue": 6253000192,
       "net_income": 936000000,
-      "pct_1d": 0.25,
-      "pct_1w": 3.11,
-      "rsl_26d": 1.72,
-      "rsl_26w": 16.96,
-      "rsl_vs_sector_26d": -0.96,
-      "rsl_vs_sector_26w": 16.71
+      "pct_1d": 0.27,
+      "pct_1w": 3.14,
+      "rsl_26d": 1.74,
+      "rsl_26w": 16.99,
+      "rsl_vs_sector_26d": -0.94,
+      "rsl_vs_sector_26w": 16.74
     },
     {
       "ticker": "FDX",
@@ -5236,8 +5236,8 @@
       "pct_1w": 5.19,
       "rsl_26d": 5.8,
       "rsl_26w": -1.32,
-      "rsl_vs_sector_26d": 1.17,
-      "rsl_vs_sector_26w": -5.64
+      "rsl_vs_sector_26d": 1.16,
+      "rsl_vs_sector_26w": -5.65
     },
     {
       "ticker": "DGX",
@@ -5254,8 +5254,8 @@
       "pct_1w": -0.41,
       "rsl_26d": 9.07,
       "rsl_26w": 36.79,
-      "rsl_vs_sector_26d": 7.11,
-      "rsl_vs_sector_26w": 5.93
+      "rsl_vs_sector_26d": 7.08,
+      "rsl_vs_sector_26w": 6.14
     },
     {
       "ticker": "TXN",
@@ -5272,8 +5272,8 @@
       "pct_1w": 9.05,
       "rsl_26d": -4.16,
       "rsl_26w": -2.65,
-      "rsl_vs_sector_26d": 2.63,
-      "rsl_vs_sector_26w": -0.51
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "KKR",
@@ -5294,6 +5294,24 @@
       "rsl_vs_sector_26w": -8.86
     },
     {
+      "ticker": "CDW",
+      "name": "CDW Corporation",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "smi": 44.8,
+      "signal": 40.67,
+      "diff": 4.13,
+      "market_cap": 22616696832,
+      "revenue": 24517500928,
+      "net_income": 1099100032,
+      "pct_1d": 4.56,
+      "pct_1w": 3.57,
+      "rsl_26d": 12.73,
+      "rsl_26w": 45.74,
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
+    },
+    {
       "ticker": "PPG",
       "name": "PPG Industries, Inc.",
       "sector": "Basic Materials",
@@ -5308,26 +5326,8 @@
       "pct_1w": -0.16,
       "rsl_26d": 10.32,
       "rsl_26w": 11.46,
-      "rsl_vs_sector_26d": 9.1,
-      "rsl_vs_sector_26w": 11.94
-    },
-    {
-      "ticker": "CDW",
-      "name": "CDW Corporation",
-      "sector": "Technology",
-      "industry": "Information Technology Services",
-      "smi": 44.97,
-      "signal": 40.75,
-      "diff": 4.22,
-      "market_cap": 22616696832,
-      "revenue": 24517500928,
-      "net_income": 1099100032,
-      "pct_1d": 4.56,
-      "pct_1w": 3.57,
-      "rsl_26d": 12.73,
-      "rsl_26w": 45.74,
-      "rsl_vs_sector_26d": 19.52,
-      "rsl_vs_sector_26w": 47.88
+      "rsl_vs_sector_26d": 9.08,
+      "rsl_vs_sector_26w": 11.92
     },
     {
       "ticker": "FOXA",
@@ -5380,8 +5380,8 @@
       "pct_1w": -0.88,
       "rsl_26d": 12.91,
       "rsl_26w": -10.63,
-      "rsl_vs_sector_26d": 11.69,
-      "rsl_vs_sector_26w": -10.15
+      "rsl_vs_sector_26d": 11.67,
+      "rsl_vs_sector_26w": -10.17
     },
     {
       "ticker": "ABNB",
@@ -5398,8 +5398,8 @@
       "pct_1w": 5.83,
       "rsl_26d": 7.91,
       "rsl_26w": 36.66,
-      "rsl_vs_sector_26d": 3.54,
-      "rsl_vs_sector_26w": 33.79
+      "rsl_vs_sector_26d": 3.53,
+      "rsl_vs_sector_26w": 33.77
     },
     {
       "ticker": "ILMN",
@@ -5416,8 +5416,8 @@
       "pct_1w": 8.63,
       "rsl_26d": -22.11,
       "rsl_26w": 33.58,
-      "rsl_vs_sector_26d": -24.07,
-      "rsl_vs_sector_26w": 2.72
+      "rsl_vs_sector_26d": -24.1,
+      "rsl_vs_sector_26w": 2.93
     },
     {
       "ticker": "OTIS",
@@ -5434,8 +5434,8 @@
       "pct_1w": -0.61,
       "rsl_26d": 6.31,
       "rsl_26w": 12.01,
-      "rsl_vs_sector_26d": 1.68,
-      "rsl_vs_sector_26w": 7.69
+      "rsl_vs_sector_26d": 1.67,
+      "rsl_vs_sector_26w": 7.68
     },
     {
       "ticker": "EVRG",
@@ -5470,8 +5470,8 @@
       "pct_1w": 1.2,
       "rsl_26d": 0.69,
       "rsl_26w": 15.5,
-      "rsl_vs_sector_26d": -3.94,
-      "rsl_vs_sector_26w": 11.18
+      "rsl_vs_sector_26d": -3.95,
+      "rsl_vs_sector_26w": 11.17
     },
     {
       "ticker": "MU",
@@ -5488,8 +5488,8 @@
       "pct_1w": 26.59,
       "rsl_26d": -18.05,
       "rsl_26w": -21.59,
-      "rsl_vs_sector_26d": -11.26,
-      "rsl_vs_sector_26w": -19.45
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "LUV",
@@ -5506,8 +5506,8 @@
       "pct_1w": 2.57,
       "rsl_26d": 8.49,
       "rsl_26w": 10.73,
-      "rsl_vs_sector_26d": 3.86,
-      "rsl_vs_sector_26w": 6.41
+      "rsl_vs_sector_26d": 3.85,
+      "rsl_vs_sector_26w": 6.4
     },
     {
       "ticker": "CVNA",
@@ -5524,8 +5524,8 @@
       "pct_1w": 4.72,
       "rsl_26d": 19.94,
       "rsl_26w": -2.68,
-      "rsl_vs_sector_26d": 15.57,
-      "rsl_vs_sector_26w": -5.55
+      "rsl_vs_sector_26d": 15.56,
+      "rsl_vs_sector_26w": -5.57
     },
     {
       "ticker": "APP",
@@ -5546,6 +5546,24 @@
       "rsl_vs_sector_26w": -27.92
     },
     {
+      "ticker": "Q",
+      "name": "Qnity Electronics, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "smi": 47.32,
+      "signal": 26.54,
+      "diff": 20.79,
+      "market_cap": 25438486528,
+      "revenue": 5489999872,
+      "net_income": 558000000,
+      "pct_1d": 3.88,
+      "pct_1w": 12.32,
+      "rsl_26d": 2.55,
+      "rsl_26w": -21.89,
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
+    },
+    {
       "ticker": "WY",
       "name": "Weyerhaeuser Company",
       "sector": "Real Estate",
@@ -5564,24 +5582,6 @@
       "rsl_vs_sector_26w": -14.0
     },
     {
-      "ticker": "Q",
-      "name": "Qnity Electronics, Inc.",
-      "sector": "Technology",
-      "industry": "Semiconductor Equipment & Materials",
-      "smi": 47.41,
-      "signal": 26.58,
-      "diff": 20.83,
-      "market_cap": 25438486528,
-      "revenue": 5489999872,
-      "net_income": 558000000,
-      "pct_1d": 3.88,
-      "pct_1w": 12.32,
-      "rsl_26d": 2.55,
-      "rsl_26w": -21.89,
-      "rsl_vs_sector_26d": 9.34,
-      "rsl_vs_sector_26w": -19.75
-    },
-    {
       "ticker": "VMC",
       "name": "Vulcan Materials Company (Holdi",
       "sector": "Basic Materials",
@@ -5596,8 +5596,8 @@
       "pct_1w": -0.32,
       "rsl_26d": 10.7,
       "rsl_26w": 2.9,
-      "rsl_vs_sector_26d": 9.48,
-      "rsl_vs_sector_26w": 3.38
+      "rsl_vs_sector_26d": 9.46,
+      "rsl_vs_sector_26w": 3.36
     },
     {
       "ticker": "HLT",
@@ -5614,8 +5614,8 @@
       "pct_1w": 0.79,
       "rsl_26d": 7.09,
       "rsl_26w": 12.69,
-      "rsl_vs_sector_26d": 2.72,
-      "rsl_vs_sector_26w": 9.82
+      "rsl_vs_sector_26d": 2.71,
+      "rsl_vs_sector_26w": 9.8
     },
     {
       "ticker": "SLB",
@@ -5650,8 +5650,26 @@
       "pct_1w": 5.0,
       "rsl_26d": 6.52,
       "rsl_26w": 5.86,
-      "rsl_vs_sector_26d": 2.15,
-      "rsl_vs_sector_26w": 2.99
+      "rsl_vs_sector_26d": 2.14,
+      "rsl_vs_sector_26w": 2.97
+    },
+    {
+      "ticker": "AEP",
+      "name": "American Electric Power Company",
+      "sector": "Utilities",
+      "industry": "Utilities - Regulated Electric",
+      "smi": 48.5,
+      "signal": 31.93,
+      "diff": 16.57,
+      "market_cap": 70951780352,
+      "revenue": 23612000256,
+      "net_income": 3356000000,
+      "pct_1d": 0.01,
+      "pct_1w": 2.12,
+      "rsl_26d": 0.76,
+      "rsl_26w": 4.44,
+      "rsl_vs_sector_26d": -3.45,
+      "rsl_vs_sector_26w": 2.36
     },
     {
       "ticker": "TEL",
@@ -5668,26 +5686,8 @@
       "pct_1w": 2.33,
       "rsl_26d": -3.61,
       "rsl_26w": 2.18,
-      "rsl_vs_sector_26d": 3.18,
-      "rsl_vs_sector_26w": 4.32
-    },
-    {
-      "ticker": "AEP",
-      "name": "American Electric Power Company",
-      "sector": "Utilities",
-      "industry": "Utilities - Regulated Electric",
-      "smi": 48.53,
-      "signal": 31.95,
-      "diff": 16.58,
-      "market_cap": 70951780352,
-      "revenue": 23612000256,
-      "net_income": 3356000000,
-      "pct_1d": 0.01,
-      "pct_1w": 2.12,
-      "rsl_26d": 0.76,
-      "rsl_26w": 4.44,
-      "rsl_vs_sector_26d": -3.45,
-      "rsl_vs_sector_26w": 2.36
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "WEC",
@@ -5722,8 +5722,8 @@
       "pct_1w": 12.08,
       "rsl_26d": 22.63,
       "rsl_26w": -17.04,
-      "rsl_vs_sector_26d": 18.0,
-      "rsl_vs_sector_26w": -21.36
+      "rsl_vs_sector_26d": 17.99,
+      "rsl_vs_sector_26w": -21.37
     },
     {
       "ticker": "EQT",
@@ -5794,8 +5794,8 @@
       "pct_1w": 1.8,
       "rsl_26d": 6.02,
       "rsl_26w": 37.18,
-      "rsl_vs_sector_26d": 1.65,
-      "rsl_vs_sector_26w": 34.31
+      "rsl_vs_sector_26d": 1.64,
+      "rsl_vs_sector_26w": 34.29
     },
     {
       "ticker": "TDG",
@@ -5812,8 +5812,8 @@
       "pct_1w": 5.94,
       "rsl_26d": 7.86,
       "rsl_26w": -3.12,
-      "rsl_vs_sector_26d": 3.23,
-      "rsl_vs_sector_26w": -7.44
+      "rsl_vs_sector_26d": 3.22,
+      "rsl_vs_sector_26w": -7.45
     },
     {
       "ticker": "BALL",
@@ -5830,8 +5830,26 @@
       "pct_1w": -0.79,
       "rsl_26d": 3.98,
       "rsl_26w": 22.75,
-      "rsl_vs_sector_26d": -0.39,
-      "rsl_vs_sector_26w": 19.88
+      "rsl_vs_sector_26d": -0.4,
+      "rsl_vs_sector_26w": 19.86
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra Corp.",
+      "sector": "Utilities",
+      "industry": "Utilities - Independent Power Producers",
+      "smi": 50.51,
+      "signal": 31.2,
+      "diff": 19.31,
+      "market_cap": 45383856128,
+      "revenue": 20587999232,
+      "net_income": 2515000064,
+      "pct_1d": -0.31,
+      "pct_1w": 10.22,
+      "rsl_26d": -8.82,
+      "rsl_26w": -16.29,
+      "rsl_vs_sector_26d": -13.03,
+      "rsl_vs_sector_26w": -18.37
     },
     {
       "ticker": "DOC",
@@ -5852,24 +5870,6 @@
       "rsl_vs_sector_26w": 10.32
     },
     {
-      "ticker": "VST",
-      "name": "Vistra Corp.",
-      "sector": "Utilities",
-      "industry": "Utilities - Independent Power Producers",
-      "smi": 50.57,
-      "signal": 31.23,
-      "diff": 19.33,
-      "market_cap": 45383856128,
-      "revenue": 20587999232,
-      "net_income": 2515000064,
-      "pct_1d": -0.31,
-      "pct_1w": 10.22,
-      "rsl_26d": -8.82,
-      "rsl_26w": -16.29,
-      "rsl_vs_sector_26d": -13.03,
-      "rsl_vs_sector_26w": -18.37
-    },
-    {
       "ticker": "ANET",
       "name": "Arista Networks, Inc.",
       "sector": "Technology",
@@ -5884,8 +5884,8 @@
       "pct_1w": 22.66,
       "rsl_26d": 7.57,
       "rsl_26w": 26.14,
-      "rsl_vs_sector_26d": 14.36,
-      "rsl_vs_sector_26w": 28.28
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "EXE",
@@ -5920,8 +5920,8 @@
       "pct_1w": 3.77,
       "rsl_26d": -2.39,
       "rsl_26w": -27.23,
-      "rsl_vs_sector_26d": -7.02,
-      "rsl_vs_sector_26w": -31.55
+      "rsl_vs_sector_26d": -7.03,
+      "rsl_vs_sector_26w": -31.56
     },
     {
       "ticker": "TMUS",
@@ -5956,8 +5956,8 @@
       "pct_1w": 3.39,
       "rsl_26d": -0.04,
       "rsl_26w": 24.67,
-      "rsl_vs_sector_26d": 6.75,
-      "rsl_vs_sector_26w": 26.81
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "ICE",
@@ -5992,8 +5992,8 @@
       "pct_1w": 3.81,
       "rsl_26d": 29.69,
       "rsl_26w": 22.48,
-      "rsl_vs_sector_26d": 36.48,
-      "rsl_vs_sector_26w": 24.62
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "HPQ",
@@ -6010,8 +6010,8 @@
       "pct_1w": 1.25,
       "rsl_26d": -6.08,
       "rsl_26w": 19.21,
-      "rsl_vs_sector_26d": 0.71,
-      "rsl_vs_sector_26w": 21.35
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "NUE",
@@ -6028,8 +6028,8 @@
       "pct_1w": 5.86,
       "rsl_26d": -2.91,
       "rsl_26w": 5.67,
-      "rsl_vs_sector_26d": -4.13,
-      "rsl_vs_sector_26w": 6.15
+      "rsl_vs_sector_26d": -4.15,
+      "rsl_vs_sector_26w": 6.13
     },
     {
       "ticker": "LNT",
@@ -6064,8 +6064,8 @@
       "pct_1w": 2.55,
       "rsl_26d": 2.57,
       "rsl_26w": 12.81,
-      "rsl_vs_sector_26d": 0.61,
-      "rsl_vs_sector_26w": -18.05
+      "rsl_vs_sector_26d": 0.58,
+      "rsl_vs_sector_26w": -17.84
     },
     {
       "ticker": "TRGP",
@@ -6136,8 +6136,8 @@
       "pct_1w": 5.98,
       "rsl_26d": 2.36,
       "rsl_26w": 13.96,
-      "rsl_vs_sector_26d": -2.27,
-      "rsl_vs_sector_26w": 9.64
+      "rsl_vs_sector_26d": -2.28,
+      "rsl_vs_sector_26w": 9.63
     },
     {
       "ticker": "VRT",
@@ -6154,8 +6154,8 @@
       "pct_1w": 18.56,
       "rsl_26d": -1.4,
       "rsl_26w": -34.83,
-      "rsl_vs_sector_26d": -6.03,
-      "rsl_vs_sector_26w": -39.15
+      "rsl_vs_sector_26d": -6.04,
+      "rsl_vs_sector_26w": -39.16
     },
     {
       "ticker": "TPR",
@@ -6172,8 +6172,8 @@
       "pct_1w": 1.81,
       "rsl_26d": 18.45,
       "rsl_26w": -8.69,
-      "rsl_vs_sector_26d": 14.08,
-      "rsl_vs_sector_26w": -11.56
+      "rsl_vs_sector_26d": 14.07,
+      "rsl_vs_sector_26w": -11.58
     },
     {
       "ticker": "OKTA",
@@ -6190,26 +6190,8 @@
       "pct_1w": 15.07,
       "rsl_26d": 2.7,
       "rsl_26w": 88.34,
-      "rsl_vs_sector_26d": 9.49,
-      "rsl_vs_sector_26w": 90.48
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde plc",
-      "sector": "Basic Materials",
-      "industry": "Specialty Chemicals",
-      "smi": 52.85,
-      "signal": 49.75,
-      "diff": 3.11,
-      "market_cap": 242460508160,
-      "revenue": 36238000128,
-      "net_income": 7007000064,
-      "pct_1d": 0.95,
-      "pct_1w": 0.67,
-      "rsl_26d": 3.83,
-      "rsl_26w": 6.8,
-      "rsl_vs_sector_26d": 2.61,
-      "rsl_vs_sector_26w": 7.28
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "PEG",
@@ -6234,9 +6216,9 @@
       "name": "Flex Ltd.",
       "sector": "Technology",
       "industry": "Electronic Components",
-      "smi": 53.41,
-      "signal": 35.84,
-      "diff": 17.57,
+      "smi": 53.39,
+      "signal": 35.83,
+      "diff": 17.56,
       "market_cap": 29608587264,
       "revenue": 30954000384,
       "net_income": 1037000000,
@@ -6244,15 +6226,15 @@
       "pct_1w": 19.2,
       "rsl_26d": -3.85,
       "rsl_26w": -46.85,
-      "rsl_vs_sector_26d": 2.94,
-      "rsl_vs_sector_26w": -44.71
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "ETN",
       "name": "Eaton Corporation, PLC",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "smi": 53.46,
+      "smi": 53.45,
       "signal": 31.57,
       "diff": 21.89,
       "market_cap": 138309894144,
@@ -6262,8 +6244,8 @@
       "pct_1w": 12.02,
       "rsl_26d": -7.05,
       "rsl_26w": -10.64,
-      "rsl_vs_sector_26d": -11.68,
-      "rsl_vs_sector_26w": -14.96
+      "rsl_vs_sector_26d": -11.69,
+      "rsl_vs_sector_26w": -14.97
     },
     {
       "ticker": "HONA",
@@ -6280,7 +6262,7 @@
       "pct_1w": 9.14,
       "rsl_26d": 2.84,
       "rsl_26w": null,
-      "rsl_vs_sector_26d": -1.79,
+      "rsl_vs_sector_26d": -1.8,
       "rsl_vs_sector_26w": null
     },
     {
@@ -6290,7 +6272,7 @@
       "industry": "Semiconductor Equipment & Materials",
       "smi": 53.57,
       "signal": 33.64,
-      "diff": 19.94,
+      "diff": 19.93,
       "market_cap": 39799320576,
       "revenue": 5000771072,
       "net_income": 1373069056,
@@ -6298,8 +6280,8 @@
       "pct_1w": 20.16,
       "rsl_26d": -21.19,
       "rsl_26w": -31.83,
-      "rsl_vs_sector_26d": -14.4,
-      "rsl_vs_sector_26w": -29.69
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "MAR",
@@ -6316,26 +6298,8 @@
       "pct_1w": 1.99,
       "rsl_26d": 8.85,
       "rsl_26w": 13.32,
-      "rsl_vs_sector_26d": 4.48,
-      "rsl_vs_sector_26w": 10.45
-    },
-    {
-      "ticker": "HD",
-      "name": "Home Depot, Inc. (The)",
-      "sector": "Consumer Cyclical",
-      "industry": "Home Improvement Retail",
-      "smi": 53.81,
-      "signal": 54.48,
-      "diff": -0.67,
-      "market_cap": 354107817984,
-      "revenue": 171222007808,
-      "net_income": 14339000320,
-      "pct_1d": -0.41,
-      "pct_1w": -1.77,
-      "rsl_26d": 11.42,
-      "rsl_26w": 13.57,
-      "rsl_vs_sector_26d": 7.05,
-      "rsl_vs_sector_26w": 10.7
+      "rsl_vs_sector_26d": 4.47,
+      "rsl_vs_sector_26w": 10.43
     },
     {
       "ticker": "CMI",
@@ -6352,8 +6316,8 @@
       "pct_1w": 8.51,
       "rsl_26d": -13.51,
       "rsl_26w": -28.77,
-      "rsl_vs_sector_26d": -18.14,
-      "rsl_vs_sector_26w": -33.09
+      "rsl_vs_sector_26d": -18.15,
+      "rsl_vs_sector_26w": -33.1
     },
     {
       "ticker": "ITW",
@@ -6370,8 +6334,8 @@
       "pct_1w": 0.2,
       "rsl_26d": 3.52,
       "rsl_26w": 16.97,
-      "rsl_vs_sector_26d": -1.11,
-      "rsl_vs_sector_26w": 12.65
+      "rsl_vs_sector_26d": -1.12,
+      "rsl_vs_sector_26w": 12.64
     },
     {
       "ticker": "DE",
@@ -6379,7 +6343,7 @@
       "sector": "Industrials",
       "industry": "Farm & Heavy Construction Machinery",
       "smi": 54.22,
-      "signal": 38.82,
+      "signal": 38.81,
       "diff": 15.41,
       "market_cap": 179513901056,
       "revenue": 47703998464,
@@ -6388,8 +6352,8 @@
       "pct_1w": 3.86,
       "rsl_26d": 4.1,
       "rsl_26w": 23.41,
-      "rsl_vs_sector_26d": -0.53,
-      "rsl_vs_sector_26w": 19.09
+      "rsl_vs_sector_26d": -0.54,
+      "rsl_vs_sector_26w": 19.08
     },
     {
       "ticker": "EIX",
@@ -6414,9 +6378,9 @@
       "name": "Xcel Energy Inc.",
       "sector": "Utilities",
       "industry": "Utilities - Regulated Electric",
-      "smi": 54.31,
-      "signal": 38.45,
-      "diff": 15.85,
+      "smi": 54.25,
+      "signal": 38.42,
+      "diff": 15.83,
       "market_cap": 52896874496,
       "revenue": 14872999936,
       "net_income": 2668999936,
@@ -6442,8 +6406,8 @@
       "pct_1w": -1.61,
       "rsl_26d": -1.26,
       "rsl_26w": 18.53,
-      "rsl_vs_sector_26d": -5.63,
-      "rsl_vs_sector_26w": 15.66
+      "rsl_vs_sector_26d": -5.64,
+      "rsl_vs_sector_26w": 15.64
     },
     {
       "ticker": "LITE",
@@ -6460,8 +6424,8 @@
       "pct_1w": 28.55,
       "rsl_26d": -29.27,
       "rsl_26w": -28.34,
-      "rsl_vs_sector_26d": -22.48,
-      "rsl_vs_sector_26w": -26.2
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "SBUX",
@@ -6478,8 +6442,26 @@
       "pct_1w": 1.54,
       "rsl_26d": 6.8,
       "rsl_26w": 11.62,
-      "rsl_vs_sector_26d": 2.43,
-      "rsl_vs_sector_26w": 8.75
+      "rsl_vs_sector_26d": 2.42,
+      "rsl_vs_sector_26w": 8.73
+    },
+    {
+      "ticker": "UDR",
+      "name": "UDR, Inc.",
+      "sector": "Real Estate",
+      "industry": "REIT - Residential",
+      "smi": 54.72,
+      "signal": 41.36,
+      "diff": 13.36,
+      "market_cap": 13455993856,
+      "revenue": 1750148992,
+      "net_income": 692980992,
+      "pct_1d": 1.06,
+      "pct_1w": 1.09,
+      "rsl_26d": 4.52,
+      "rsl_26w": 2.46,
+      "rsl_vs_sector_26d": 1.84,
+      "rsl_vs_sector_26w": 2.21
     },
     {
       "ticker": "KLAC",
@@ -6496,26 +6478,8 @@
       "pct_1w": 14.97,
       "rsl_26d": 0.56,
       "rsl_26w": -19.5,
-      "rsl_vs_sector_26d": 7.35,
-      "rsl_vs_sector_26w": -17.36
-    },
-    {
-      "ticker": "UDR",
-      "name": "UDR, Inc.",
-      "sector": "Real Estate",
-      "industry": "REIT - Residential",
-      "smi": 54.83,
-      "signal": 41.41,
-      "diff": 13.41,
-      "market_cap": 13455993856,
-      "revenue": 1750148992,
-      "net_income": 692980992,
-      "pct_1d": 1.06,
-      "pct_1w": 1.09,
-      "rsl_26d": 4.52,
-      "rsl_26w": 2.46,
-      "rsl_vs_sector_26d": 1.84,
-      "rsl_vs_sector_26w": 2.21
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "GPN",
@@ -6532,8 +6496,26 @@
       "pct_1w": -0.46,
       "rsl_26d": 17.39,
       "rsl_26w": 27.44,
-      "rsl_vs_sector_26d": 12.76,
-      "rsl_vs_sector_26w": 23.12
+      "rsl_vs_sector_26d": 12.75,
+      "rsl_vs_sector_26w": 23.11
+    },
+    {
+      "ticker": "AKAM",
+      "name": "Akamai Technologies, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "smi": 55.06,
+      "signal": 46.52,
+      "diff": 8.55,
+      "market_cap": 14630606848,
+      "revenue": 4390164992,
+      "net_income": 387899008,
+      "pct_1d": 6.81,
+      "pct_1w": 14.41,
+      "rsl_26d": 1.86,
+      "rsl_26w": -32.17,
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "P",
@@ -6550,26 +6532,8 @@
       "pct_1w": 26.01,
       "rsl_26d": -13.99,
       "rsl_26w": 50.07,
-      "rsl_vs_sector_26d": -7.2,
-      "rsl_vs_sector_26w": 52.21
-    },
-    {
-      "ticker": "AKAM",
-      "name": "Akamai Technologies, Inc.",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "smi": 55.09,
-      "signal": 46.53,
-      "diff": 8.56,
-      "market_cap": 14630606848,
-      "revenue": 4390164992,
-      "net_income": 387899008,
-      "pct_1d": 6.81,
-      "pct_1w": 14.41,
-      "rsl_26d": 1.86,
-      "rsl_26w": -32.17,
-      "rsl_vs_sector_26d": 8.65,
-      "rsl_vs_sector_26w": -30.03
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "CAT",
@@ -6586,8 +6550,26 @@
       "pct_1w": 9.64,
       "rsl_26d": -16.43,
       "rsl_26w": -31.65,
-      "rsl_vs_sector_26d": -21.06,
-      "rsl_vs_sector_26w": -35.97
+      "rsl_vs_sector_26d": -21.07,
+      "rsl_vs_sector_26w": -35.98
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc",
+      "sector": "Basic Materials",
+      "industry": "Specialty Chemicals",
+      "smi": 55.3,
+      "signal": 50.97,
+      "diff": 4.33,
+      "market_cap": 242460508160,
+      "revenue": 36238000128,
+      "net_income": 7007000064,
+      "pct_1d": 1.26,
+      "pct_1w": 0.98,
+      "rsl_26d": 4.15,
+      "rsl_26w": 7.13,
+      "rsl_vs_sector_26d": 2.91,
+      "rsl_vs_sector_26w": 7.59
     },
     {
       "ticker": "ALLE",
@@ -6604,8 +6586,8 @@
       "pct_1w": 0.28,
       "rsl_26d": 6.75,
       "rsl_26w": 49.32,
-      "rsl_vs_sector_26d": 2.12,
-      "rsl_vs_sector_26w": 45.0
+      "rsl_vs_sector_26d": 2.11,
+      "rsl_vs_sector_26w": 44.99
     },
     {
       "ticker": "JBL",
@@ -6622,8 +6604,8 @@
       "pct_1w": 12.98,
       "rsl_26d": -8.99,
       "rsl_26w": -29.26,
-      "rsl_vs_sector_26d": -2.2,
-      "rsl_vs_sector_26w": -27.12
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "SHW",
@@ -6640,8 +6622,8 @@
       "pct_1w": -0.14,
       "rsl_26d": 10.84,
       "rsl_26w": 19.2,
-      "rsl_vs_sector_26d": 9.62,
-      "rsl_vs_sector_26w": 19.68
+      "rsl_vs_sector_26d": 9.6,
+      "rsl_vs_sector_26w": 19.66
     },
     {
       "ticker": "ADP",
@@ -6658,8 +6640,8 @@
       "pct_1w": -0.48,
       "rsl_26d": 7.54,
       "rsl_26w": 44.08,
-      "rsl_vs_sector_26d": 14.33,
-      "rsl_vs_sector_26w": 46.22
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "PYPL",
@@ -6694,8 +6676,8 @@
       "pct_1w": 20.4,
       "rsl_26d": -32.15,
       "rsl_26w": -22.97,
-      "rsl_vs_sector_26d": -25.36,
-      "rsl_vs_sector_26w": -20.83
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "CPAY",
@@ -6712,8 +6694,8 @@
       "pct_1w": 2.03,
       "rsl_26d": 16.76,
       "rsl_26w": 28.12,
-      "rsl_vs_sector_26d": 23.55,
-      "rsl_vs_sector_26w": 30.26
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "RDDT",
@@ -6766,17 +6748,17 @@
       "pct_1w": 0.31,
       "rsl_26d": 1.02,
       "rsl_26w": 41.71,
-      "rsl_vs_sector_26d": 7.81,
-      "rsl_vs_sector_26w": 43.85
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "BIIB",
       "name": "Biogen Inc.",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
-      "smi": 56.71,
-      "signal": 43.42,
-      "diff": 13.29,
+      "smi": 56.61,
+      "signal": 43.37,
+      "diff": 13.24,
       "market_cap": 45565583360,
       "revenue": 10297299968,
       "net_income": 347500000,
@@ -6784,8 +6766,8 @@
       "pct_1w": 17.9,
       "rsl_26d": 21.97,
       "rsl_26w": 57.27,
-      "rsl_vs_sector_26d": 20.01,
-      "rsl_vs_sector_26w": 26.41
+      "rsl_vs_sector_26d": 19.98,
+      "rsl_vs_sector_26w": 26.62
     },
     {
       "ticker": "MRVL",
@@ -6802,8 +6784,8 @@
       "pct_1w": 23.31,
       "rsl_26d": -33.72,
       "rsl_26w": -21.21,
-      "rsl_vs_sector_26d": -26.93,
-      "rsl_vs_sector_26w": -19.07
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "PH",
@@ -6820,8 +6802,8 @@
       "pct_1w": 6.99,
       "rsl_26d": 6.88,
       "rsl_26w": 14.2,
-      "rsl_vs_sector_26d": 2.25,
-      "rsl_vs_sector_26w": 9.88
+      "rsl_vs_sector_26d": 2.24,
+      "rsl_vs_sector_26w": 9.87
     },
     {
       "ticker": "CME",
@@ -6856,8 +6838,8 @@
       "pct_1w": 6.86,
       "rsl_26d": -1.27,
       "rsl_26w": 7.95,
-      "rsl_vs_sector_26d": -5.9,
-      "rsl_vs_sector_26w": 3.63
+      "rsl_vs_sector_26d": -5.91,
+      "rsl_vs_sector_26w": 3.62
     },
     {
       "ticker": "FTV",
@@ -6874,8 +6856,8 @@
       "pct_1w": 2.97,
       "rsl_26d": 10.47,
       "rsl_26w": 16.98,
-      "rsl_vs_sector_26d": 17.26,
-      "rsl_vs_sector_26w": 19.12
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "T",
@@ -6910,8 +6892,8 @@
       "pct_1w": 19.34,
       "rsl_26d": -5.06,
       "rsl_26w": -33.68,
-      "rsl_vs_sector_26d": 1.73,
-      "rsl_vs_sector_26w": -31.54
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "MAS",
@@ -6928,8 +6910,26 @@
       "pct_1w": 0.09,
       "rsl_26d": 16.19,
       "rsl_26w": 24.88,
-      "rsl_vs_sector_26d": 11.56,
-      "rsl_vs_sector_26w": 20.56
+      "rsl_vs_sector_26d": 11.55,
+      "rsl_vs_sector_26w": 20.55
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot, Inc. (The)",
+      "sector": "Consumer Cyclical",
+      "industry": "Home Improvement Retail",
+      "smi": 57.41,
+      "signal": 56.28,
+      "diff": 1.13,
+      "market_cap": 354107817984,
+      "revenue": 171222007808,
+      "net_income": 14339000320,
+      "pct_1d": 0.25,
+      "pct_1w": -1.12,
+      "rsl_26d": 12.15,
+      "rsl_26w": 14.31,
+      "rsl_vs_sector_26d": 7.77,
+      "rsl_vs_sector_26w": 11.42
     },
     {
       "ticker": "ON",
@@ -6946,17 +6946,17 @@
       "pct_1w": 14.52,
       "rsl_26d": -9.05,
       "rsl_26w": -40.68,
-      "rsl_vs_sector_26d": -2.26,
-      "rsl_vs_sector_26w": -38.54
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "KEYS",
       "name": "Keysight Technologies Inc.",
       "sector": "Technology",
       "industry": "Scientific & Technical Instruments",
-      "smi": 57.59,
-      "signal": 38.7,
-      "diff": 18.89,
+      "smi": 57.57,
+      "signal": 38.69,
+      "diff": 18.88,
       "market_cap": 51484794880,
       "revenue": 7157000192,
       "net_income": 1514000000,
@@ -6964,8 +6964,8 @@
       "pct_1w": 13.2,
       "rsl_26d": -9.84,
       "rsl_26w": -10.43,
-      "rsl_vs_sector_26d": -3.05,
-      "rsl_vs_sector_26w": -8.29
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "GEV",
@@ -6982,8 +6982,8 @@
       "pct_1w": 17.68,
       "rsl_26d": -6.0,
       "rsl_26w": -13.01,
-      "rsl_vs_sector_26d": -10.63,
-      "rsl_vs_sector_26w": -17.33
+      "rsl_vs_sector_26d": -10.64,
+      "rsl_vs_sector_26w": -17.34
     },
     {
       "ticker": "NCLH",
@@ -7000,8 +7000,8 @@
       "pct_1w": 12.59,
       "rsl_26d": 21.52,
       "rsl_26w": 4.36,
-      "rsl_vs_sector_26d": 17.15,
-      "rsl_vs_sector_26w": 1.49
+      "rsl_vs_sector_26d": 17.14,
+      "rsl_vs_sector_26w": 1.47
     },
     {
       "ticker": "MPWR",
@@ -7018,8 +7018,8 @@
       "pct_1w": 22.05,
       "rsl_26d": 20.32,
       "rsl_26w": -6.62,
-      "rsl_vs_sector_26d": 27.11,
-      "rsl_vs_sector_26w": -4.48
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "BA",
@@ -7036,8 +7036,8 @@
       "pct_1w": 5.49,
       "rsl_26d": 3.2,
       "rsl_26w": -24.91,
-      "rsl_vs_sector_26d": -1.43,
-      "rsl_vs_sector_26w": -29.23
+      "rsl_vs_sector_26d": -1.44,
+      "rsl_vs_sector_26w": -29.24
     },
     {
       "ticker": "APO",
@@ -7090,8 +7090,8 @@
       "pct_1w": 11.37,
       "rsl_26d": 18.27,
       "rsl_26w": 421.21,
-      "rsl_vs_sector_26d": 16.31,
-      "rsl_vs_sector_26w": 390.35
+      "rsl_vs_sector_26d": 16.28,
+      "rsl_vs_sector_26w": 390.56
     },
     {
       "ticker": "IVZ",
@@ -7126,8 +7126,8 @@
       "pct_1w": 1.42,
       "rsl_26d": 13.94,
       "rsl_26w": 16.19,
-      "rsl_vs_sector_26d": 9.31,
-      "rsl_vs_sector_26w": 11.87
+      "rsl_vs_sector_26d": 9.3,
+      "rsl_vs_sector_26w": 11.86
     },
     {
       "ticker": "OKE",
@@ -7162,8 +7162,8 @@
       "pct_1w": 12.32,
       "rsl_26d": 4.95,
       "rsl_26w": 10.69,
-      "rsl_vs_sector_26d": 11.74,
-      "rsl_vs_sector_26w": 12.83
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "LHX",
@@ -7180,8 +7180,8 @@
       "pct_1w": 3.03,
       "rsl_26d": 4.02,
       "rsl_26w": -13.63,
-      "rsl_vs_sector_26d": -0.61,
-      "rsl_vs_sector_26w": -17.95
+      "rsl_vs_sector_26d": -0.62,
+      "rsl_vs_sector_26w": -17.96
     },
     {
       "ticker": "WTW",
@@ -7206,9 +7206,9 @@
       "name": "United Rentals, Inc.",
       "sector": "Industrials",
       "industry": "Rental & Leasing Services",
-      "smi": 60.85,
+      "smi": 60.84,
       "signal": 37.13,
-      "diff": 23.72,
+      "diff": 23.71,
       "market_cap": 72380489728,
       "revenue": 17496000512,
       "net_income": 2856999936,
@@ -7216,8 +7216,8 @@
       "pct_1w": 15.09,
       "rsl_26d": 0.78,
       "rsl_26w": 17.82,
-      "rsl_vs_sector_26d": -3.85,
-      "rsl_vs_sector_26w": 13.5
+      "rsl_vs_sector_26d": -3.86,
+      "rsl_vs_sector_26w": 13.49
     },
     {
       "ticker": "STX",
@@ -7234,17 +7234,17 @@
       "pct_1w": 23.15,
       "rsl_26d": -12.9,
       "rsl_26w": -33.78,
-      "rsl_vs_sector_26d": -6.11,
-      "rsl_vs_sector_26w": -31.64
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "LDOS",
       "name": "Leidos Holdings, Inc.",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "smi": 61.09,
-      "signal": 42.9,
-      "diff": 18.19,
+      "smi": 61.07,
+      "signal": 42.89,
+      "diff": 18.18,
       "market_cap": 17180512256,
       "revenue": 17795000320,
       "net_income": 1419000064,
@@ -7252,8 +7252,8 @@
       "pct_1w": 7.82,
       "rsl_26d": 0.85,
       "rsl_26w": 10.94,
-      "rsl_vs_sector_26d": 7.64,
-      "rsl_vs_sector_26w": 13.08
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "BKR",
@@ -7288,8 +7288,8 @@
       "pct_1w": 20.85,
       "rsl_26d": -16.45,
       "rsl_26w": -49.43,
-      "rsl_vs_sector_26d": -9.66,
-      "rsl_vs_sector_26w": -47.29
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "CHTR",
@@ -7332,9 +7332,9 @@
       "name": "PACCAR Inc.",
       "sector": "Industrials",
       "industry": "Farm & Heavy Construction Machinery",
-      "smi": 61.97,
-      "signal": 57.19,
-      "diff": 4.78,
+      "smi": 61.9,
+      "signal": 57.15,
+      "diff": 4.74,
       "market_cap": 59553017856,
       "revenue": 29080500224,
       "net_income": 2761700096,
@@ -7342,8 +7342,8 @@
       "pct_1w": 4.78,
       "rsl_26d": 9.4,
       "rsl_26w": 3.1,
-      "rsl_vs_sector_26d": 4.77,
-      "rsl_vs_sector_26w": -1.22
+      "rsl_vs_sector_26d": 4.76,
+      "rsl_vs_sector_26w": -1.23
     },
     {
       "ticker": "CRL",
@@ -7351,8 +7351,8 @@
       "sector": "Healthcare",
       "industry": "Diagnostics & Research",
       "smi": 62.21,
-      "signal": 51.8,
-      "diff": 10.42,
+      "signal": 51.79,
+      "diff": 10.41,
       "market_cap": 17228247040,
       "revenue": 3976867072,
       "net_income": 40187000,
@@ -7360,8 +7360,8 @@
       "pct_1w": 8.27,
       "rsl_26d": 0.2,
       "rsl_26w": 98.96,
-      "rsl_vs_sector_26d": -1.76,
-      "rsl_vs_sector_26w": 68.1
+      "rsl_vs_sector_26d": -1.79,
+      "rsl_vs_sector_26w": 68.31
     },
     {
       "ticker": "TRMB",
@@ -7378,8 +7378,8 @@
       "pct_1w": -1.38,
       "rsl_26d": -13.73,
       "rsl_26w": -3.4,
-      "rsl_vs_sector_26d": -6.94,
-      "rsl_vs_sector_26w": -1.26
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "REGN",
@@ -7396,8 +7396,8 @@
       "pct_1w": 1.99,
       "rsl_26d": 22.83,
       "rsl_26w": 63.24,
-      "rsl_vs_sector_26d": 20.87,
-      "rsl_vs_sector_26w": 32.38
+      "rsl_vs_sector_26d": 20.84,
+      "rsl_vs_sector_26w": 32.59
     },
     {
       "ticker": "WAB",
@@ -7405,7 +7405,7 @@
       "sector": "Industrials",
       "industry": "Railroads",
       "smi": 62.54,
-      "signal": 47.5,
+      "signal": 47.49,
       "diff": 15.04,
       "market_cap": 50669604864,
       "revenue": 12213999616,
@@ -7414,8 +7414,8 @@
       "pct_1w": 5.0,
       "rsl_26d": 8.36,
       "rsl_26w": 15.87,
-      "rsl_vs_sector_26d": 3.73,
-      "rsl_vs_sector_26w": 11.55
+      "rsl_vs_sector_26d": 3.72,
+      "rsl_vs_sector_26w": 11.54
     },
     {
       "ticker": "HII",
@@ -7432,8 +7432,8 @@
       "pct_1w": 4.41,
       "rsl_26d": 11.1,
       "rsl_26w": 1.9,
-      "rsl_vs_sector_26d": 6.47,
-      "rsl_vs_sector_26w": -2.42
+      "rsl_vs_sector_26d": 6.46,
+      "rsl_vs_sector_26w": -2.43
     },
     {
       "ticker": "YUM",
@@ -7450,8 +7450,8 @@
       "pct_1w": 0.34,
       "rsl_26d": 12.13,
       "rsl_26w": 13.91,
-      "rsl_vs_sector_26d": 7.76,
-      "rsl_vs_sector_26w": 11.04
+      "rsl_vs_sector_26d": 7.75,
+      "rsl_vs_sector_26w": 11.02
     },
     {
       "ticker": "SRE",
@@ -7486,8 +7486,8 @@
       "pct_1w": 5.72,
       "rsl_26d": -7.01,
       "rsl_26w": -9.18,
-      "rsl_vs_sector_26d": -11.64,
-      "rsl_vs_sector_26w": -13.5
+      "rsl_vs_sector_26d": -11.65,
+      "rsl_vs_sector_26w": -13.51
     },
     {
       "ticker": "EMR",
@@ -7504,17 +7504,17 @@
       "pct_1w": 7.8,
       "rsl_26d": 2.31,
       "rsl_26w": 18.68,
-      "rsl_vs_sector_26d": -2.32,
-      "rsl_vs_sector_26w": 14.36
+      "rsl_vs_sector_26d": -2.33,
+      "rsl_vs_sector_26w": 14.35
     },
     {
       "ticker": "NRG",
       "name": "NRG Energy, Inc.",
       "sector": "Utilities",
       "industry": "Utilities - Independent Power Producers",
-      "smi": 63.35,
-      "signal": 51.45,
-      "diff": 11.9,
+      "smi": 63.25,
+      "signal": 51.4,
+      "diff": 11.85,
       "market_cap": 21611190272,
       "revenue": 34956001280,
       "net_income": 1191000064,
@@ -7558,8 +7558,8 @@
       "pct_1w": 3.25,
       "rsl_26d": 1.06,
       "rsl_26w": 17.03,
-      "rsl_vs_sector_26d": -3.57,
-      "rsl_vs_sector_26w": 12.71
+      "rsl_vs_sector_26d": -3.58,
+      "rsl_vs_sector_26w": 12.7
     },
     {
       "ticker": "TGT",
@@ -7594,8 +7594,8 @@
       "pct_1w": 3.79,
       "rsl_26d": -0.17,
       "rsl_26w": 18.75,
-      "rsl_vs_sector_26d": -4.8,
-      "rsl_vs_sector_26w": 14.43
+      "rsl_vs_sector_26d": -4.81,
+      "rsl_vs_sector_26w": 14.42
     },
     {
       "ticker": "WDC",
@@ -7612,8 +7612,8 @@
       "pct_1w": 21.04,
       "rsl_26d": -13.42,
       "rsl_26w": -37.88,
-      "rsl_vs_sector_26d": -6.63,
-      "rsl_vs_sector_26w": -35.74
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "AXON",
@@ -7630,8 +7630,8 @@
       "pct_1w": 5.1,
       "rsl_26d": -15.34,
       "rsl_26w": -19.65,
-      "rsl_vs_sector_26d": -19.97,
-      "rsl_vs_sector_26w": -23.97
+      "rsl_vs_sector_26d": -19.98,
+      "rsl_vs_sector_26w": -23.98
     },
     {
       "ticker": "AMGN",
@@ -7648,8 +7648,26 @@
       "pct_1w": 1.76,
       "rsl_26d": 7.22,
       "rsl_26w": 43.44,
-      "rsl_vs_sector_26d": 5.26,
-      "rsl_vs_sector_26w": 12.58
+      "rsl_vs_sector_26d": 5.23,
+      "rsl_vs_sector_26w": 12.79
+    },
+    {
+      "ticker": "MOS",
+      "name": "Mosaic Company (The)",
+      "sector": "Basic Materials",
+      "industry": "Agricultural Inputs",
+      "smi": 64.89,
+      "signal": 44.76,
+      "diff": 20.14,
+      "market_cap": 6955731456,
+      "revenue": 11896399872,
+      "net_income": -1122000000,
+      "pct_1d": 0.0,
+      "pct_1w": 7.52,
+      "rsl_26d": 16.44,
+      "rsl_26w": -7.68,
+      "rsl_vs_sector_26d": 15.2,
+      "rsl_vs_sector_26w": -7.22
     },
     {
       "ticker": "WMB",
@@ -7670,24 +7688,6 @@
       "rsl_vs_sector_26w": -3.74
     },
     {
-      "ticker": "MOS",
-      "name": "Mosaic Company (The)",
-      "sector": "Basic Materials",
-      "industry": "Agricultural Inputs",
-      "smi": 65.14,
-      "signal": 44.88,
-      "diff": 20.26,
-      "market_cap": 6955731456,
-      "revenue": 11896399872,
-      "net_income": -1122000000,
-      "pct_1d": 0.0,
-      "pct_1w": 7.52,
-      "rsl_26d": 16.44,
-      "rsl_26w": -7.68,
-      "rsl_vs_sector_26d": 15.22,
-      "rsl_vs_sector_26w": -7.2
-    },
-    {
       "ticker": "EME",
       "name": "EMCOR Group, Inc.",
       "sector": "Industrials",
@@ -7702,17 +7702,17 @@
       "pct_1w": 10.03,
       "rsl_26d": 3.81,
       "rsl_26w": -16.24,
-      "rsl_vs_sector_26d": -0.82,
-      "rsl_vs_sector_26w": -20.56
+      "rsl_vs_sector_26d": -0.83,
+      "rsl_vs_sector_26w": -20.57
     },
     {
       "ticker": "TT",
       "name": "Trane Technologies plc",
       "sector": "Industrials",
       "industry": "Building Products & Equipment",
-      "smi": 65.46,
-      "signal": 46.84,
-      "diff": 18.62,
+      "smi": 65.35,
+      "signal": 46.78,
+      "diff": 18.57,
       "market_cap": 94895505408,
       "revenue": 23227099136,
       "net_income": 3202700032,
@@ -7720,8 +7720,8 @@
       "pct_1w": 7.45,
       "rsl_26d": -5.98,
       "rsl_26w": -3.49,
-      "rsl_vs_sector_26d": -10.61,
-      "rsl_vs_sector_26w": -7.81
+      "rsl_vs_sector_26d": -10.62,
+      "rsl_vs_sector_26w": -7.82
     },
     {
       "ticker": "WAT",
@@ -7738,8 +7738,8 @@
       "pct_1w": 6.42,
       "rsl_26d": 3.33,
       "rsl_26w": 26.22,
-      "rsl_vs_sector_26d": 1.37,
-      "rsl_vs_sector_26w": -4.64
+      "rsl_vs_sector_26d": 1.34,
+      "rsl_vs_sector_26w": -4.43
     },
     {
       "ticker": "INTC",
@@ -7756,8 +7756,8 @@
       "pct_1w": 15.77,
       "rsl_26d": -32.73,
       "rsl_26w": -45.01,
-      "rsl_vs_sector_26d": -25.94,
-      "rsl_vs_sector_26w": -42.87
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "ECL",
@@ -7774,16 +7774,16 @@
       "pct_1w": 1.1,
       "rsl_26d": 7.22,
       "rsl_26w": 22.65,
-      "rsl_vs_sector_26d": 6.0,
-      "rsl_vs_sector_26w": 23.13
+      "rsl_vs_sector_26d": 5.98,
+      "rsl_vs_sector_26w": 23.11
     },
     {
       "ticker": "CHRW",
       "name": "C.H. Robinson Worldwide, Inc.",
       "sector": "Industrials",
       "industry": "Integrated Freight & Logistics",
-      "smi": 66.55,
-      "signal": 66.28,
+      "smi": 66.54,
+      "signal": 66.27,
       "diff": 0.27,
       "market_cap": 17130376192,
       "revenue": 18217725952,
@@ -7792,8 +7792,8 @@
       "pct_1w": 2.02,
       "rsl_26d": 2.9,
       "rsl_26w": -16.66,
-      "rsl_vs_sector_26d": -1.73,
-      "rsl_vs_sector_26w": -20.98
+      "rsl_vs_sector_26d": -1.74,
+      "rsl_vs_sector_26w": -20.99
     },
     {
       "ticker": "ZBRA",
@@ -7810,8 +7810,8 @@
       "pct_1w": 3.3,
       "rsl_26d": -13.83,
       "rsl_26w": 35.0,
-      "rsl_vs_sector_26d": -7.04,
-      "rsl_vs_sector_26w": 37.14
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "VRSN",
@@ -7828,8 +7828,8 @@
       "pct_1w": 2.23,
       "rsl_26d": 7.7,
       "rsl_26w": 15.08,
-      "rsl_vs_sector_26d": 14.49,
-      "rsl_vs_sector_26w": 17.22
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "DASH",
@@ -7846,8 +7846,8 @@
       "pct_1w": 4.89,
       "rsl_26d": 2.33,
       "rsl_26w": 9.57,
-      "rsl_vs_sector_26d": -2.04,
-      "rsl_vs_sector_26w": 6.7
+      "rsl_vs_sector_26d": -2.05,
+      "rsl_vs_sector_26w": 6.68
     },
     {
       "ticker": "JCI",
@@ -7864,8 +7864,8 @@
       "pct_1w": 8.16,
       "rsl_26d": -5.29,
       "rsl_26w": 10.74,
-      "rsl_vs_sector_26d": -9.92,
-      "rsl_vs_sector_26w": 6.42
+      "rsl_vs_sector_26d": -9.93,
+      "rsl_vs_sector_26w": 6.41
     },
     {
       "ticker": "MA",
@@ -7908,7 +7908,7 @@
       "name": "Bloom Energy Corporation",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "smi": 67.27,
+      "smi": 67.26,
       "signal": 45.57,
       "diff": 21.7,
       "market_cap": 67167289344,
@@ -7918,8 +7918,8 @@
       "pct_1w": 48.59,
       "rsl_26d": 3.97,
       "rsl_26w": -20.29,
-      "rsl_vs_sector_26d": -0.66,
-      "rsl_vs_sector_26w": -24.61
+      "rsl_vs_sector_26d": -0.67,
+      "rsl_vs_sector_26w": -24.62
     },
     {
       "ticker": "BX",
@@ -7954,8 +7954,8 @@
       "pct_1w": 3.38,
       "rsl_26d": 2.96,
       "rsl_26w": 0.71,
-      "rsl_vs_sector_26d": -1.67,
-      "rsl_vs_sector_26w": -3.61
+      "rsl_vs_sector_26d": -1.68,
+      "rsl_vs_sector_26w": -3.62
     },
     {
       "ticker": "ROP",
@@ -7972,8 +7972,8 @@
       "pct_1w": 0.5,
       "rsl_26d": 11.74,
       "rsl_26w": 49.89,
-      "rsl_vs_sector_26d": 18.53,
-      "rsl_vs_sector_26w": 52.03
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "SO",
@@ -8008,8 +8008,8 @@
       "pct_1w": 15.77,
       "rsl_26d": -2.08,
       "rsl_26w": -8.74,
-      "rsl_vs_sector_26d": 4.71,
-      "rsl_vs_sector_26w": -6.6
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "GE",
@@ -8026,8 +8026,8 @@
       "pct_1w": 7.12,
       "rsl_26d": 14.07,
       "rsl_26w": 5.16,
-      "rsl_vs_sector_26d": 9.44,
-      "rsl_vs_sector_26w": 0.84
+      "rsl_vs_sector_26d": 9.43,
+      "rsl_vs_sector_26w": 0.83
     },
     {
       "ticker": "HWM",
@@ -8044,8 +8044,8 @@
       "pct_1w": 9.61,
       "rsl_26d": 20.59,
       "rsl_26w": -10.31,
-      "rsl_vs_sector_26d": 15.96,
-      "rsl_vs_sector_26w": -14.63
+      "rsl_vs_sector_26d": 15.95,
+      "rsl_vs_sector_26w": -14.64
     },
     {
       "ticker": "CARR",
@@ -8062,17 +8062,17 @@
       "pct_1w": 4.71,
       "rsl_26d": -1.99,
       "rsl_26w": -10.94,
-      "rsl_vs_sector_26d": -6.62,
-      "rsl_vs_sector_26w": -15.26
+      "rsl_vs_sector_26d": -6.63,
+      "rsl_vs_sector_26w": -15.27
     },
     {
       "ticker": "CTSH",
       "name": "Cognizant Technology Solutions ",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "smi": 68.52,
-      "signal": 55.17,
-      "diff": 13.35,
+      "smi": 68.49,
+      "signal": 55.15,
+      "diff": 13.34,
       "market_cap": 28922867712,
       "revenue": 21891000320,
       "net_income": 2572999936,
@@ -8080,26 +8080,8 @@
       "pct_1w": 2.18,
       "rsl_26d": -1.79,
       "rsl_26w": 17.32,
-      "rsl_vs_sector_26d": 5.0,
-      "rsl_vs_sector_26w": 19.46
-    },
-    {
-      "ticker": "TECH",
-      "name": "Bio-Techne Corp",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "smi": 68.55,
-      "signal": 51.93,
-      "diff": 16.62,
-      "market_cap": 11466051584,
-      "revenue": 1228195968,
-      "net_income": 171951008,
-      "pct_1d": 0.0,
-      "pct_1w": 0.25,
-      "rsl_26d": 0.52,
-      "rsl_26w": 43.89,
-      "rsl_vs_sector_26d": -1.44,
-      "rsl_vs_sector_26w": 13.03
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "KMI",
@@ -8134,8 +8116,8 @@
       "pct_1w": 6.05,
       "rsl_26d": 12.56,
       "rsl_26w": 18.33,
-      "rsl_vs_sector_26d": 8.19,
-      "rsl_vs_sector_26w": 15.46
+      "rsl_vs_sector_26d": 8.18,
+      "rsl_vs_sector_26w": 15.44
     },
     {
       "ticker": "INVH",
@@ -8170,8 +8152,8 @@
       "pct_1w": 13.74,
       "rsl_26d": -2.86,
       "rsl_26w": -31.5,
-      "rsl_vs_sector_26d": -7.49,
-      "rsl_vs_sector_26w": -35.82
+      "rsl_vs_sector_26d": -7.5,
+      "rsl_vs_sector_26w": -35.83
     },
     {
       "ticker": "FFIV",
@@ -8180,7 +8162,7 @@
       "industry": "Software - Infrastructure",
       "smi": 69.16,
       "signal": 55.4,
-      "diff": 13.76,
+      "diff": 13.75,
       "market_cap": 22313252864,
       "revenue": 3416668928,
       "net_income": 722148992,
@@ -8188,8 +8170,8 @@
       "pct_1w": 23.61,
       "rsl_26d": -14.69,
       "rsl_26w": 2.2,
-      "rsl_vs_sector_26d": -7.9,
-      "rsl_vs_sector_26w": 4.34
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "NSC",
@@ -8206,8 +8188,8 @@
       "pct_1w": 3.58,
       "rsl_26d": -0.04,
       "rsl_26w": 11.8,
-      "rsl_vs_sector_26d": -4.67,
-      "rsl_vs_sector_26w": 7.48
+      "rsl_vs_sector_26d": -4.68,
+      "rsl_vs_sector_26w": 7.47
     },
     {
       "ticker": "NXPI",
@@ -8224,17 +8206,17 @@
       "pct_1w": 18.05,
       "rsl_26d": 13.14,
       "rsl_26w": -10.04,
-      "rsl_vs_sector_26d": 19.93,
-      "rsl_vs_sector_26w": -7.9
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "CNP",
       "name": "CenterPoint Energy, Inc (Holdin",
       "sector": "Utilities",
       "industry": "Utilities - Regulated Electric",
-      "smi": 69.67,
-      "signal": 49.83,
-      "diff": 19.84,
+      "smi": 69.58,
+      "signal": 49.79,
+      "diff": 19.79,
       "market_cap": 27701739520,
       "revenue": 9822999552,
       "net_income": 1155000064,
@@ -8260,8 +8242,8 @@
       "pct_1w": 20.3,
       "rsl_26d": 17.53,
       "rsl_26w": -4.39,
-      "rsl_vs_sector_26d": 12.9,
-      "rsl_vs_sector_26w": -8.71
+      "rsl_vs_sector_26d": 12.89,
+      "rsl_vs_sector_26w": -8.72
     },
     {
       "ticker": "LYV",
@@ -8286,18 +8268,18 @@
       "name": "Microchip Technology Incorporat",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "smi": 70.35,
-      "signal": 55.43,
-      "diff": 14.91,
+      "smi": 70.37,
+      "signal": 55.44,
+      "diff": 14.93,
       "market_cap": 36373184512,
       "revenue": 5603400192,
       "net_income": 726899968,
-      "pct_1d": 8.09,
-      "pct_1w": 15.91,
+      "pct_1d": 8.1,
+      "pct_1w": 15.92,
       "rsl_26d": -15.94,
       "rsl_26w": -28.37,
-      "rsl_vs_sector_26d": -9.15,
-      "rsl_vs_sector_26w": -26.23
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "JBHT",
@@ -8314,8 +8296,8 @@
       "pct_1w": 4.83,
       "rsl_26d": 3.22,
       "rsl_26w": -13.24,
-      "rsl_vs_sector_26d": -1.41,
-      "rsl_vs_sector_26w": -17.56
+      "rsl_vs_sector_26d": -1.42,
+      "rsl_vs_sector_26w": -17.57
     },
     {
       "ticker": "D",
@@ -8394,9 +8376,9 @@
       "name": "American Water Works Company, I",
       "sector": "Utilities",
       "industry": "Utilities - Regulated Water",
-      "smi": 71.45,
-      "signal": 62.55,
-      "diff": 8.9,
+      "smi": 71.3,
+      "signal": 62.48,
+      "diff": 8.82,
       "market_cap": 30916970496,
       "revenue": 5343000064,
       "net_income": 1136000000,
@@ -8426,6 +8408,24 @@
       "rsl_vs_sector_26w": 22.23
     },
     {
+      "ticker": "ARES",
+      "name": "Ares Management Corporation",
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "smi": 72.54,
+      "signal": 60.39,
+      "diff": 12.15,
+      "market_cap": 46520344576,
+      "revenue": 4980667904,
+      "net_income": 281732000,
+      "pct_1d": 2.1,
+      "pct_1w": 4.63,
+      "rsl_26d": 14.69,
+      "rsl_26w": 11.32,
+      "rsl_vs_sector_26d": 13.55,
+      "rsl_vs_sector_26w": 1.2
+    },
+    {
       "ticker": "CMG",
       "name": "Chipotle Mexican Grill, Inc.",
       "sector": "Consumer Cyclical",
@@ -8440,26 +8440,8 @@
       "pct_1w": 3.21,
       "rsl_26d": 37.96,
       "rsl_26w": 21.16,
-      "rsl_vs_sector_26d": 33.59,
-      "rsl_vs_sector_26w": 18.29
-    },
-    {
-      "ticker": "ARES",
-      "name": "Ares Management Corporation",
-      "sector": "Financial Services",
-      "industry": "Asset Management",
-      "smi": 72.71,
-      "signal": 60.47,
-      "diff": 12.23,
-      "market_cap": 46520344576,
-      "revenue": 4980667904,
-      "net_income": 281732000,
-      "pct_1d": 2.1,
-      "pct_1w": 4.63,
-      "rsl_26d": 14.69,
-      "rsl_26w": 11.32,
-      "rsl_vs_sector_26d": 13.55,
-      "rsl_vs_sector_26w": 1.2
+      "rsl_vs_sector_26d": 33.58,
+      "rsl_vs_sector_26w": 18.27
     },
     {
       "ticker": "COHR",
@@ -8476,17 +8458,17 @@
       "pct_1w": 37.64,
       "rsl_26d": 14.53,
       "rsl_26w": -25.29,
-      "rsl_vs_sector_26d": 21.32,
-      "rsl_vs_sector_26w": -23.15
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "XYL",
       "name": "Xylem Inc.",
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
-      "smi": 73.47,
-      "signal": 60.06,
-      "diff": 13.41,
+      "smi": 73.25,
+      "signal": 59.95,
+      "diff": 13.3,
       "market_cap": 22960979968,
       "revenue": 9059000320,
       "net_income": 1082000000,
@@ -8494,8 +8476,8 @@
       "pct_1w": 3.84,
       "rsl_26d": 8.3,
       "rsl_26w": -7.84,
-      "rsl_vs_sector_26d": 3.67,
-      "rsl_vs_sector_26w": -12.16
+      "rsl_vs_sector_26d": 3.66,
+      "rsl_vs_sector_26w": -12.17
     },
     {
       "ticker": "APD",
@@ -8512,8 +8494,8 @@
       "pct_1w": 2.98,
       "rsl_26d": 5.38,
       "rsl_26w": 17.64,
-      "rsl_vs_sector_26d": 4.16,
-      "rsl_vs_sector_26w": 18.12
+      "rsl_vs_sector_26d": 4.14,
+      "rsl_vs_sector_26w": 18.1
     },
     {
       "ticker": "RL",
@@ -8530,8 +8512,8 @@
       "pct_1w": 0.96,
       "rsl_26d": 3.4,
       "rsl_26w": 11.76,
-      "rsl_vs_sector_26d": -0.97,
-      "rsl_vs_sector_26w": 8.89
+      "rsl_vs_sector_26d": -0.98,
+      "rsl_vs_sector_26w": 8.87
     },
     {
       "ticker": "MMM",
@@ -8548,8 +8530,8 @@
       "pct_1w": 0.6,
       "rsl_26d": 11.77,
       "rsl_26w": 25.78,
-      "rsl_vs_sector_26d": 7.14,
-      "rsl_vs_sector_26w": 21.46
+      "rsl_vs_sector_26d": 7.13,
+      "rsl_vs_sector_26w": 21.45
     },
     {
       "ticker": "IR",
@@ -8566,8 +8548,8 @@
       "pct_1w": 6.41,
       "rsl_26d": 17.16,
       "rsl_26w": 23.55,
-      "rsl_vs_sector_26d": 12.53,
-      "rsl_vs_sector_26w": 19.23
+      "rsl_vs_sector_26d": 12.52,
+      "rsl_vs_sector_26w": 19.22
     },
     {
       "ticker": "TDY",
@@ -8584,8 +8566,8 @@
       "pct_1w": 8.69,
       "rsl_26d": 4.4,
       "rsl_26w": 10.32,
-      "rsl_vs_sector_26d": 11.19,
-      "rsl_vs_sector_26w": 12.46
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "DD",
@@ -8602,8 +8584,8 @@
       "pct_1w": 4.73,
       "rsl_26d": 16.86,
       "rsl_26w": 11.24,
-      "rsl_vs_sector_26d": 15.64,
-      "rsl_vs_sector_26w": 11.72
+      "rsl_vs_sector_26d": 15.62,
+      "rsl_vs_sector_26w": 11.7
     },
     {
       "ticker": "GD",
@@ -8611,8 +8593,8 @@
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "smi": 75.6,
-      "signal": 59.75,
-      "diff": 15.86,
+      "signal": 59.74,
+      "diff": 15.85,
       "market_cap": 101109612544,
       "revenue": 56519999488,
       "net_income": 4656999936,
@@ -8620,8 +8602,8 @@
       "pct_1w": 3.86,
       "rsl_26d": 5.43,
       "rsl_26w": 8.89,
-      "rsl_vs_sector_26d": 0.8,
-      "rsl_vs_sector_26w": 4.57
+      "rsl_vs_sector_26d": 0.79,
+      "rsl_vs_sector_26w": 4.56
     },
     {
       "ticker": "NDSN",
@@ -8638,8 +8620,8 @@
       "pct_1w": 5.47,
       "rsl_26d": 4.41,
       "rsl_26w": 18.53,
-      "rsl_vs_sector_26d": -0.22,
-      "rsl_vs_sector_26w": 14.21
+      "rsl_vs_sector_26d": -0.23,
+      "rsl_vs_sector_26w": 14.2
     },
     {
       "ticker": "TKO",
@@ -8674,8 +8656,8 @@
       "pct_1w": 6.33,
       "rsl_26d": -0.7,
       "rsl_26w": -17.28,
-      "rsl_vs_sector_26d": -5.33,
-      "rsl_vs_sector_26w": -21.6
+      "rsl_vs_sector_26d": -5.34,
+      "rsl_vs_sector_26w": -21.61
     },
     {
       "ticker": "RTX",
@@ -8692,8 +8674,8 @@
       "pct_1w": 4.74,
       "rsl_26d": 6.0,
       "rsl_26w": 15.19,
-      "rsl_vs_sector_26d": 1.37,
-      "rsl_vs_sector_26w": 10.87
+      "rsl_vs_sector_26d": 1.36,
+      "rsl_vs_sector_26w": 10.86
     },
     {
       "ticker": "GNRC",
@@ -8710,8 +8692,8 @@
       "pct_1w": 15.09,
       "rsl_26d": 21.2,
       "rsl_26w": -15.52,
-      "rsl_vs_sector_26d": 16.57,
-      "rsl_vs_sector_26w": -19.84
+      "rsl_vs_sector_26d": 16.56,
+      "rsl_vs_sector_26w": -19.85
     },
     {
       "ticker": "EL",
@@ -8764,8 +8746,8 @@
       "pct_1w": 5.83,
       "rsl_26d": 6.71,
       "rsl_26w": 5.29,
-      "rsl_vs_sector_26d": 2.08,
-      "rsl_vs_sector_26w": 0.97
+      "rsl_vs_sector_26d": 2.07,
+      "rsl_vs_sector_26w": 0.96
     },
     {
       "ticker": "PANW",
@@ -8773,7 +8755,7 @@
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "smi": 80.03,
-      "signal": 76.21,
+      "signal": 76.2,
       "diff": 3.83,
       "market_cap": 379228127232,
       "revenue": 12451000320,
@@ -8782,17 +8764,17 @@
       "pct_1w": 29.7,
       "rsl_26d": 14.99,
       "rsl_26w": 63.98,
-      "rsl_vs_sector_26d": 21.78,
-      "rsl_vs_sector_26w": 66.12
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "HUBB",
       "name": "Hubbell Inc",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
-      "smi": 80.39,
-      "signal": 66.88,
-      "diff": 13.51,
+      "smi": 80.3,
+      "signal": 66.83,
+      "diff": 13.46,
       "market_cap": 24035715072,
       "revenue": 6593699840,
       "net_income": 907600000,
@@ -8800,17 +8782,17 @@
       "pct_1w": 6.48,
       "rsl_26d": 5.12,
       "rsl_26w": -3.31,
-      "rsl_vs_sector_26d": 0.49,
-      "rsl_vs_sector_26w": -7.63
+      "rsl_vs_sector_26d": 0.48,
+      "rsl_vs_sector_26w": -7.64
     },
     {
       "ticker": "IBM",
       "name": "International Business Machines",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "smi": 80.64,
-      "signal": 66.94,
-      "diff": 13.7,
+      "smi": 80.62,
+      "signal": 66.93,
+      "diff": 13.69,
       "market_cap": 259596353536,
       "revenue": 69868003328,
       "net_income": 11160000512,
@@ -8818,8 +8800,8 @@
       "pct_1w": 12.81,
       "rsl_26d": 10.52,
       "rsl_26w": -6.46,
-      "rsl_vs_sector_26d": 17.31,
-      "rsl_vs_sector_26w": -4.32
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "PLTR",
@@ -8836,8 +8818,8 @@
       "pct_1w": 11.11,
       "rsl_26d": -8.53,
       "rsl_26w": 16.12,
-      "rsl_vs_sector_26d": -1.74,
-      "rsl_vs_sector_26w": 18.26
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "FTNT",
@@ -8854,8 +8836,8 @@
       "pct_1w": 21.95,
       "rsl_26d": -11.04,
       "rsl_26w": 19.29,
-      "rsl_vs_sector_26d": -4.25,
-      "rsl_vs_sector_26w": 21.43
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "LOW",
@@ -8872,8 +8854,8 @@
       "pct_1w": 1.03,
       "rsl_26d": 20.13,
       "rsl_26w": 12.46,
-      "rsl_vs_sector_26d": 15.76,
-      "rsl_vs_sector_26w": 9.59
+      "rsl_vs_sector_26d": 15.75,
+      "rsl_vs_sector_26w": 9.57
     },
     {
       "ticker": "HON",
@@ -8890,8 +8872,8 @@
       "pct_1w": 5.43,
       "rsl_26d": 8.8,
       "rsl_26w": -4.28,
-      "rsl_vs_sector_26d": 4.17,
-      "rsl_vs_sector_26w": -8.6
+      "rsl_vs_sector_26d": 4.16,
+      "rsl_vs_sector_26w": -8.61
     },
     {
       "ticker": "EXPD",
@@ -8908,8 +8890,8 @@
       "pct_1w": 5.35,
       "rsl_26d": 4.58,
       "rsl_26w": 32.83,
-      "rsl_vs_sector_26d": -0.05,
-      "rsl_vs_sector_26w": 28.51
+      "rsl_vs_sector_26d": -0.06,
+      "rsl_vs_sector_26w": 28.5
     },
     {
       "ticker": "PCG",
@@ -8934,9 +8916,9 @@
       "name": "Martin Marietta Materials, Inc.",
       "sector": "Basic Materials",
       "industry": "Building Materials",
-      "smi": 83.79,
-      "signal": 75.16,
-      "diff": 8.64,
+      "smi": 83.78,
+      "signal": 75.15,
+      "diff": 8.63,
       "market_cap": 39907430400,
       "revenue": 7210999808,
       "net_income": 825000000,
@@ -8944,8 +8926,8 @@
       "pct_1w": 4.75,
       "rsl_26d": 11.58,
       "rsl_26w": -3.08,
-      "rsl_vs_sector_26d": 10.36,
-      "rsl_vs_sector_26w": -2.6
+      "rsl_vs_sector_26d": 10.34,
+      "rsl_vs_sector_26w": -2.62
     },
     {
       "ticker": "TSLA",
@@ -8962,17 +8944,17 @@
       "pct_1w": 11.74,
       "rsl_26d": 4.25,
       "rsl_26w": -2.53,
-      "rsl_vs_sector_26d": -0.12,
-      "rsl_vs_sector_26w": -5.4
+      "rsl_vs_sector_26d": -0.13,
+      "rsl_vs_sector_26w": -5.42
     },
     {
       "ticker": "MSI",
       "name": "Motorola Solutions, Inc.",
       "sector": "Technology",
       "industry": "Communication Equipment",
-      "smi": 85.57,
-      "signal": 76.11,
-      "diff": 9.47,
+      "smi": 85.54,
+      "signal": 76.09,
+      "diff": 9.45,
       "market_cap": 93524443136,
       "revenue": 12602999808,
       "net_income": 2084000000,
@@ -8980,8 +8962,8 @@
       "pct_1w": 4.56,
       "rsl_26d": 16.97,
       "rsl_26w": 41.05,
-      "rsl_vs_sector_26d": 23.76,
-      "rsl_vs_sector_26w": 43.19
+      "rsl_vs_sector_26d": NaN,
+      "rsl_vs_sector_26w": NaN
     },
     {
       "ticker": "DRI",
@@ -8998,8 +8980,8 @@
       "pct_1w": 1.17,
       "rsl_26d": 14.03,
       "rsl_26w": 21.6,
-      "rsl_vs_sector_26d": 9.66,
-      "rsl_vs_sector_26w": 18.73
+      "rsl_vs_sector_26d": 9.65,
+      "rsl_vs_sector_26w": 18.71
     },
     {
       "ticker": "DIS",
@@ -9024,9 +9006,9 @@
       "name": "United Parcel Service, Inc.",
       "sector": "Industrials",
       "industry": "Integrated Freight & Logistics",
-      "smi": 88.52,
-      "signal": 80.53,
-      "diff": 7.99,
+      "smi": 88.43,
+      "signal": 80.49,
+      "diff": 7.95,
       "market_cap": 101435547648,
       "revenue": 91367997440,
       "net_income": 4422000128,
@@ -9034,8 +9016,8 @@
       "pct_1w": 6.87,
       "rsl_26d": 13.95,
       "rsl_26w": 15.12,
-      "rsl_vs_sector_26d": 9.32,
-      "rsl_vs_sector_26w": 10.8
+      "rsl_vs_sector_26d": 9.31,
+      "rsl_vs_sector_26w": 10.79
     }
   ]
 }
